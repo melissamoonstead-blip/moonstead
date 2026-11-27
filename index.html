@@ -1,0 +1,1836 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melissa's Moonstead · Astrology and reflection</title>
+<meta name="description" content="Astrology readings and journal prompts structured by neuroscience and psychology. Natal charts, profection years, transits, synastry, and monthly shadow-work journaling.">
+<meta name="theme-color" content="#15141C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315141C'/%3E%3Ccircle cx='32' cy='32' r='19' fill='%23EEE6D5'/%3E%3Ccircle cx='24' cy='32' r='19' fill='%2315141C'/%3E%3Ccircle cx='32' cy='32' r='23' fill='none' stroke='%23C9A24E' stroke-width='1.5'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Melissa's Moonstead · Astrology and reflection">
+<meta property="og:description" content="Astrology readings and journal prompts structured by neuroscience and psychology. Natal charts, profection years, transits, synastry, and monthly shadow-work journaling.">
+<meta property="og:url" content="https://melissamoonstead-blip.github.io/moonstead/">
+<meta property="og:image" content="https://melissamoonstead-blip.github.io/moonstead/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://melissamoonstead-blip.github.io/moonstead/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Hanken+Grotesk:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one long night sky. The buying path comes first (readings, how it works, book), then journals, the free profection finder, about, and FAQ. Neurons and constellations share one line language; color bands only where they carry meaning. */
+:root {
+  color-scheme: dark;
+  --midnight: #15141C;
+  --night: #1D1B26;
+  --aubergine: #3A2232;
+  --moss: #4A4F33;
+  --rust: #8E3B22;
+  --copper: #B8692E;
+  --gold: #C9A24E;
+  --moonglow: #EEE6D5;
+  --mist: #B5AC9C;
+  --alert: #E9967A;
+  --line: rgba(201, 162, 78, 0.28);
+  --line-soft: rgba(238, 230, 213, 0.10);
+  --display: "Bodoni Moda", "Bodoni 72", Didot, Georgia, serif;
+  --body: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--midnight);
+  color: var(--moonglow);
+  font-family: var(--body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 1080px; margin: 0 auto; }
+a { color: var(--gold); }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+.eyebrow { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin: 0; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; text-wrap: balance; margin: 0; }
+h2 { font-size: clamp(2rem, 4.6vw, 3.1rem); line-height: 1.08; letter-spacing: -0.01em; }
+h3 { font-size: 1.6rem; line-height: 1.15; }
+p { margin: 0; }
+.lede { color: var(--mist); max-width: 60ch; }
+.hint { font-size: 0.9rem; color: var(--mist); }
+.section-head { display: grid; gap: 0.9rem; margin-bottom: 2.5rem; }
+.sub-head { display: grid; gap: 0.5rem; margin-bottom: 1.5rem; }
+.sub-head h3 { font-size: 1.9rem; }
+
+section { padding-block: clamp(3.5rem, 8vw, 6rem); border-top: 1px solid var(--line-soft); scroll-margin-top: 5.5rem; }
+
+/* header */
+.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 30; background: var(--midnight); border-bottom: 1px solid transparent; transition: border-color .2s; }
+.top.scrolled { border-bottom-color: var(--line-soft); }
+.top-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 0.9rem; }
+.wordmark { font-family: var(--display); font-style: italic; font-size: 1.6rem; color: var(--moonglow); text-decoration: none; white-space: nowrap; }
+.desktop-nav { display: flex; gap: 1.25rem; }
+.desktop-nav a { font-size: 0.95rem; color: var(--mist); text-decoration: none; }
+.desktop-nav a:hover { color: var(--moonglow); }
+.top-actions { display: flex; align-items: center; gap: 0.5rem; }
+.menu-btn { display: none; align-items: center; gap: 0.55rem; font: 500 0.95rem/1 var(--body); color: var(--moonglow); background: transparent; border: 1px solid var(--line); border-radius: 2px; padding: 0.8rem 0.9rem; cursor: pointer; }
+.menu-btn .bars { display: grid; gap: 4px; width: 14px; }
+.menu-btn .bars i { display: block; height: 1px; background: currentColor; }
+.mobile-nav { display: grid; padding-bottom: 1rem; }
+.mobile-nav a { padding: 0.8rem 0; border-top: 1px solid var(--line-soft); color: var(--moonglow); text-decoration: none; font-family: var(--display); font-size: 1.35rem; }
+@media (max-width: 1100px) { .desktop-nav { display: none; } .menu-btn { display: inline-flex; } }
+@media (min-width: 1101px) { .mobile-nav { display: none !important; } }
+@media (max-width: 420px) { .top .wordmark { font-size: 1.1rem; } .top-actions .btn, .menu-btn { padding: 0.75rem 0.8rem; font-size: 0.92rem; } }
+
+/* buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; font: 500 1rem/1 var(--body); padding: 0.95rem 1.5rem; border-radius: 2px; border: 1px solid var(--copper); color: var(--moonglow); background: transparent; text-decoration: none; cursor: pointer; transition: background-color .2s, color .2s, border-color .2s; }
+.btn:hover { border-color: var(--gold); }
+.btn-primary { background: var(--copper); color: var(--midnight); }
+.btn-primary:hover { background: var(--gold); color: var(--midnight); }
+.btn-small { padding: 0.7rem 1.05rem; font-size: 0.93rem; }
+.btn[disabled] { opacity: 0.6; cursor: progress; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+/* hero */
+.hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; padding-block: clamp(2rem, 6vw, 4.5rem) clamp(3.5rem, 8vw, 6rem); overflow-x: clip; }
+.hero .eyebrow { text-wrap: balance; }
+.hero h1 { font-style: italic; font-size: clamp(3.3rem, 7.5vw, 6.25rem); line-height: 0.92; letter-spacing: -0.025em; margin: 1rem 0 0.75rem; }
+.hero h1 span { display: block; }
+.hero h1 .moons { font-style: normal; padding-left: 0.42em; }
+.hero .sub { font-family: var(--display); font-size: clamp(1.3rem, 2.6vw, 1.75rem); color: var(--gold); margin-bottom: 1.5rem; }
+.hero .lede { margin-bottom: 2rem; font-size: 1.125rem; }
+.hero-moon { position: relative; width: min(100%, 360px); aspect-ratio: 1; max-width: 100%; margin-inline: auto; margin-bottom: 2.5rem; }
+@media (max-width: 760px) { .hero { grid-template-columns: minmax(0, 1fr); } .hero > .hero-moon { order: -1; width: min(70%, 260px); } }
+.hero-moon .ring { position: absolute; inset: 0; border: 1px solid var(--line); border-radius: 50%; }
+.hero-moon .ring.inner { inset: 9%; border-style: dashed; border-color: var(--line-soft); }
+.tick { position: absolute; left: 50%; top: 0; width: 1px; height: 50%; transform-origin: bottom center; }
+.tick::before { content: ""; position: absolute; top: -1px; left: 0; width: 1px; height: 9%; background: var(--gold); opacity: 0.7; }
+.orbit { position: absolute; inset: 0; animation: spin 90s linear infinite; }
+.orbit::after { content: ""; position: absolute; top: -5px; left: 50%; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; background: var(--copper); }
+.disc { position: absolute; inset: 20%; border-radius: 50%; background: var(--moonglow); overflow: hidden; box-shadow: 0 0 0 1px var(--line); }
+.disc .shade { position: absolute; inset: -1px; border-radius: 50%; background: var(--midnight); transform: translateX(-64%); animation: wax 2.4s cubic-bezier(.2,.7,.2,1) both; }
+.hero-net { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.moon-caption { position: absolute; bottom: -2.2rem; left: 0; right: 0; text-align: center; font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mist); }
+@keyframes wax { from { transform: translateX(-10%); } to { transform: translateX(-64%); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* small moons */
+.moon { position: relative; flex: none; width: 44px; aspect-ratio: 1; border-radius: 50%; border: 1px solid currentColor; overflow: hidden; color: var(--moonglow); animation: breathe 5s ease-in-out infinite; }
+.moon .lit { position: absolute; top: 0; bottom: 0; right: 0; background: currentColor; }
+.moon.new .lit { width: 0; }
+.moon.crescent .lit { width: 28%; }
+.moon.half .lit { width: 50%; }
+.moon.gibbous .lit { width: 74%; }
+.moon.full .lit { width: 100%; }
+@keyframes breathe { 0%, 100% { box-shadow: 0 0 0 0 rgba(238, 230, 213, 0); } 50% { box-shadow: 0 0 0 6px rgba(238, 230, 213, 0.12); } }
+
+/* illustrations: shared line language for wheels and neurons */
+.ill { flex: none; overflow: visible; }
+.ill .s { fill: none; stroke: var(--gold); stroke-width: 1.2; }
+.ill .s-soft { fill: none; stroke: var(--line); stroke-width: 1; }
+.ill .s-moon { fill: none; stroke: var(--moonglow); stroke-width: 1.2; stroke-linecap: round; }
+.ill .f-gold { fill: var(--gold); }
+.ill .f-copper { fill: var(--copper); }
+.ill .f-moon { fill: var(--moonglow); }
+.ill .label { fill: var(--mist); font-family: var(--mono); font-size: 9px; letter-spacing: 0.04em; }
+.spin-slow { transform-box: view-box; transform-origin: 60px 60px; animation: spin 40s linear infinite; }
+.step-house { transform-box: view-box; transform-origin: 60px 60px; animation: spin 12s steps(12, end) infinite; }
+.orbit-planet { transform-box: view-box; transform-origin: 60px 60px; animation: spin 9s linear infinite; }
+.drift-l { animation: driftL 5s ease-in-out infinite alternate; }
+.drift-r { animation: driftR 5s ease-in-out infinite alternate; }
+.twinkle { animation: twinkle 3.6s ease-in-out infinite; }
+@keyframes driftL { from { transform: translateX(-7px); } to { transform: translateX(3px); } }
+@keyframes driftR { from { transform: translateX(7px); } to { transform: translateX(-3px); } }
+@keyframes twinkle { 0%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
+
+/* readings */
+.readings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.reading { background: var(--night); border: 1px solid var(--line-soft); padding: 1.75rem; display: flex; flex-direction: column; gap: 0.9rem; }
+.reading-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+.reading-top > div { display: grid; gap: 0.3rem; }
+.reading-top .ill { width: 76px; height: 76px; }
+.reading p { color: var(--mist); }
+.reading .price { font-family: var(--display); font-size: 1.5rem; line-height: 1.1; color: var(--gold); }
+.reading .good-for { color: var(--moonglow); }
+.good-for b { display: block; font-family: var(--mono); font-weight: 400; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.15rem; }
+.price-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-soft); }
+.price-list li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.55rem 0; border-bottom: 1px solid var(--line-soft); color: var(--mist); }
+.price-list li span:last-child { font-family: var(--mono); color: var(--moonglow); font-variant-numeric: tabular-nums; }
+.needs { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.04em; color: var(--gold); display: flex; align-items: center; gap: 0.5rem; }
+.needs::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; flex: none; }
+.reading .needs { color: var(--gold); }
+.reading .needs.ok { color: var(--mist); }
+.card-foot { margin-top: auto; border-top: 1px solid var(--line-soft); padding-top: 1rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem 1rem; }
+.reading .card-meta { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.03em; color: var(--mist); display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; }
+.note-line { margin-top: 1.25rem; font-family: var(--mono); font-size: 0.8rem; color: var(--mist); letter-spacing: 0.04em; }
+@media (max-width: 700px) { .readings { grid-template-columns: minmax(0, 1fr); } }
+.urgent { margin-top: 1rem; background: var(--rust); color: var(--moonglow); padding: clamp(1.5rem, 3vw, 2rem); display: grid; grid-template-columns: 84px minmax(0, 1fr) auto; gap: 1.25rem 2rem; align-items: center; }
+.urgent .eyebrow { color: var(--moonglow); }
+.urgent-copy { display: grid; gap: 0.5rem; min-width: 0; }
+.urgent-copy p { max-width: 62ch; }
+.urgent-note { font-size: 0.9rem; }
+.urgent-buy { display: grid; gap: 0.75rem; justify-items: start; }
+.urgent-price { font-family: var(--display); font-size: 2.3rem; line-height: 1; }
+.urgent .btn { border-color: rgba(238, 230, 213, 0.6); }
+.urgent .btn:hover { border-color: var(--moonglow); }
+.urgent .btn[disabled] { opacity: 0.55; cursor: not-allowed; }
+.urgent-full-msg { font-weight: 500; color: var(--moonglow); }
+.urgent.is-full { background: var(--night); color: var(--mist); border: 1px solid var(--line-soft); }
+.urgent.is-full .eyebrow { color: var(--mist); }
+.urgent.is-full .urgent-ill { opacity: 0.4; }
+.urgent.is-full .sweep { animation-play-state: paused; }
+.urgent-ill { width: 84px; height: 84px; }
+.urgent-ill .dial { fill: none; stroke: var(--moonglow); stroke-width: 1.4; }
+.urgent-ill .tick-s { stroke: rgba(238, 230, 213, 0.55); stroke-width: 1.2; }
+.urgent-ill .hand { stroke: var(--moonglow); stroke-width: 2.4; stroke-linecap: round; }
+.sweep { transform-box: view-box; transform-origin: 60px 60px; animation: spin 6s linear infinite; }
+@media (max-width: 700px) { .urgent { grid-template-columns: minmax(0, 1fr); } .urgent-ill { width: 60px; height: 60px; } }
+
+/* how it works */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1rem, 2.5vw, 2rem); }
+.steps li { border-top: 1px solid var(--gold); padding-top: 1.25rem; display: grid; gap: 0.7rem; align-content: start; }
+.steps .step-label { display: flex; align-items: center; gap: 0.8rem; }
+.steps .moon { width: 34px; animation: none; }
+.steps h3 { font-size: 1.4rem; }
+.steps p { color: var(--mist); }
+@media (max-width: 900px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .steps { grid-template-columns: minmax(0, 1fr); } }
+
+/* forms */
+label { display: block; font-size: 0.95rem; font-weight: 500; margin-bottom: 0.45rem; }
+label .opt { font-weight: 400; color: var(--mist); }
+select, input[type="number"], input[type="text"], input[type="email"], input[type="date"], input[type="time"], textarea {
+  width: 100%; font: 400 1rem var(--body); color: var(--moonglow); background-color: var(--midnight);
+  border: 1px solid var(--line); border-radius: 2px; padding: 0.8rem 1rem; min-height: 48px;
+}
+textarea { min-height: 7.5rem; resize: vertical; line-height: 1.55; }
+input::placeholder, textarea::placeholder { color: rgba(181, 172, 156, 0.6); }
+select {
+  appearance: none; -webkit-appearance: none; padding-right: 2.5rem; cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23C9A24E' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 1rem center;
+}
+select:hover, input:hover, textarea:hover { border-color: var(--gold); }
+[aria-invalid="true"] { border-color: var(--alert) !important; }
+.form-error, .field-error { color: var(--alert); font-size: 0.85rem; margin-top: 0.4rem; }
+
+/* profection */
+.prof { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+.prof-tool { background: var(--aubergine); padding: clamp(1.5rem, 3vw, 2.25rem); display: grid; gap: 1.25rem; }
+.prof-inputs { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); gap: 1rem; }
+.prof-out { border-top: 1px solid var(--line); padding-top: 1.25rem; display: grid; gap: 0.5rem; }
+.prof-house { font-family: var(--display); font-size: clamp(2rem, 4vw, 2.6rem); line-height: 1.05; }
+.prof-lord { font-family: var(--mono); font-size: 0.85rem; color: var(--gold); letter-spacing: 0.03em; }
+.prof-hint { font-size: 0.9rem; color: var(--mist); }
+.prof-cta { border-top: 1px solid var(--line); padding-top: 1.25rem; display: grid; gap: 0.85rem; justify-items: start; }
+.prof-cta p { font-family: var(--display); font-size: 1.3rem; }
+.house-strip { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3px; }
+.house-strip span { height: 6px; background: var(--line-soft); transition: background-color .4s; }
+.house-strip span.on { background: var(--gold); }
+.prof ol { margin: 1.5rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.6rem; color: var(--mist); }
+.prof ol li { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); gap: 0.5rem; }
+.prof ol li span { font-family: var(--mono); color: var(--gold); font-size: 0.85rem; padding-top: 0.15rem; }
+@media (max-width: 820px) { .prof { grid-template-columns: minmax(0, 1fr); } }
+
+/* booking */
+.booking { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: start; }
+.book-steps { display: grid; gap: 1.25rem; counter-reset: step; min-width: 0; }
+.step-box { border: 1px solid var(--line-soft); background: var(--night); padding: clamp(1.25rem, 3vw, 1.75rem); margin: 0; min-width: 0; display: grid; gap: 1.1rem; counter-increment: step; }
+.step-box legend { float: left; width: 100%; padding: 0; margin: 0 0 0.25rem; font-family: var(--display); font-size: 1.4rem; line-height: 1.2; display: flex; align-items: baseline; gap: 0.7rem; }
+.step-box legend::before { content: "0" counter(step); font-family: var(--mono); font-size: 0.8rem; letter-spacing: 0.06em; color: var(--gold); }
+.step-box legend + * { clear: both; }
+.field-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem 1rem; }
+.field-grid .wide { grid-column: 1 / -1; }
+.subgroup { border-top: 1px dashed var(--line); padding-top: 1.1rem; display: grid; gap: 1rem; }
+.subgroup-title { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chip { font: 500 0.95rem/1 var(--body); color: var(--moonglow); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 0.65rem 1.1rem; margin: 0; cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; position: relative; }
+.chip:hover { border-color: var(--gold); }
+.chip[aria-pressed="true"], .chip-check.on { background: var(--gold); border-color: var(--gold); color: var(--midnight); }
+.chip-check input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.chip-check:focus-within { outline: 2px solid var(--gold); outline-offset: 3px; }
+.area-chips[aria-invalid="true"] { outline: 1px solid var(--alert); outline-offset: 6px; }
+.suggest { border: 1px solid var(--line); padding: 1.1rem 1.2rem; display: grid; gap: 0.6rem; justify-items: start; }
+.suggest-name { font-family: var(--display); font-size: 1.5rem; line-height: 1.15; }
+.check { display: grid; grid-template-columns: 1.25rem minmax(0, 1fr); gap: 0.75rem; align-items: start; font-weight: 400; font-size: 0.92rem; color: var(--mist); margin: 0; cursor: pointer; }
+.check input { width: 1.1rem; height: 1.1rem; margin: 0.2rem 0 0; accent-color: var(--copper); }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+.summary-panel { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 6rem); background: var(--night); border: 1px solid var(--line); padding: 1.75rem; display: grid; gap: 1.1rem; min-width: 0; }
+.panel-title { font-size: 1.6rem; }
+.progress { display: flex; align-items: center; gap: 1rem; }
+.pmoon { position: relative; width: 48px; aspect-ratio: 1; border-radius: 50%; border: 1px solid var(--gold); overflow: hidden; background: var(--moonglow); flex: none; }
+.pmoon .shade { position: absolute; inset: -1px; border-radius: 50%; background: var(--midnight); transform: translateX(0); transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.progress-text { font-family: var(--mono); font-size: 0.8rem; color: var(--mist); letter-spacing: 0.04em; }
+#sum-body { display: grid; gap: 0.9rem; }
+.sum-rows { border-top: 1px solid var(--line-soft); }
+.sum-row { display: flex; justify-content: space-between; gap: 1rem; padding: 0.6rem 0; border-bottom: 1px solid var(--line-soft); font-size: 0.95rem; }
+.sum-row span:first-child { color: var(--mist); }
+.sum-row span:last-child { text-align: right; min-width: 0; overflow-wrap: anywhere; }
+.sum-total { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-family: var(--display); font-size: 1.6rem; }
+.sum-total span:last-child { color: var(--gold); font-variant-numeric: tabular-nums; }
+.callout { border-left: 2px solid var(--copper); border-radius: 0; padding: 0.25rem 0 0.25rem 1rem; font-size: 0.93rem; color: var(--moonglow); }
+.invoice-no { font-family: var(--mono); font-size: 0.85rem; letter-spacing: 0.06em; color: var(--gold); }
+.pay-row { display: grid; gap: 0.6rem; }
+.btn-pay { justify-content: space-between; width: 100%; }
+.btn-pay[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; }
+.pay-amt { font-family: var(--mono); }
+#panel-send { display: grid; gap: 0.9rem; border-top: 1px solid var(--line-soft); padding-top: 1.1rem; }
+#send-btn { width: 100%; }
+.booking.done { grid-template-columns: minmax(0, 1fr); max-width: 640px; }
+.booking.done .book-steps { display: none; }
+.booking.done .summary-panel { position: static; }
+@media (max-width: 900px) { .booking { grid-template-columns: minmax(0, 1fr); } .summary-panel { position: static; } }
+@media (max-width: 560px) { .field-grid { grid-template-columns: minmax(0, 1fr); } .prof-inputs { grid-template-columns: minmax(0, 1fr); } }
+
+/* journal */
+.sample { margin-bottom: clamp(3rem, 6vw, 4.5rem); }
+.chip-groups { display: grid; gap: 1.5rem; margin-bottom: 1.75rem; }
+.chip-label { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mist); margin-bottom: 0.7rem; }
+.prompt-card { border: 1px solid var(--line); padding: clamp(1.5rem, 4vw, 2.75rem); display: grid; gap: 1.1rem; }
+.prompt-text { font-family: var(--display); font-style: italic; font-size: clamp(1.4rem, 3vw, 2rem); line-height: 1.3; text-wrap: pretty; max-width: 34ch; }
+.brain-note { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 0.9rem; align-items: start; border-top: 1px solid var(--line-soft); padding-top: 1.1rem; max-width: 62ch; }
+.brain-note .ill { width: 40px; height: 40px; }
+.brain-note p { color: var(--mist); font-size: 0.97rem; }
+.brain-note .eyebrow { margin-bottom: 0.3rem; }
+.care { margin-top: 1.25rem; font-size: 0.9rem; color: var(--mist); max-width: 65ch; }
+.tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.tier { padding: 1.75rem; display: grid; grid-template-rows: auto auto 1fr auto auto auto auto; gap: 0.9rem; color: var(--moonglow); }
+.tier.t1 { background: var(--aubergine); }
+.tier.t2 { background: var(--moss); }
+.tier.t3 { background: var(--rust); }
+.tier.t2 .moon { animation-delay: 1.6s; }
+.tier.t3 .moon { animation-delay: 3.2s; }
+.tier-sub { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.tier-incl { font-family: var(--mono); font-size: 0.8rem; letter-spacing: 0.03em; border-top: 1px solid rgba(238, 230, 213, 0.25); padding-top: 0.9rem; }
+.tier-price { display: grid; gap: 0.15rem; }
+.tier-price p { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 0.6rem; }
+.tier-price .amt { font-family: var(--display); font-size: 1.9rem; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.tier-price .per { font-family: var(--mono); font-size: 0.8rem; letter-spacing: 0.04em; }
+.tier-price .per-note { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.04em; }
+.tier-foot { border-top: 1px solid rgba(238, 230, 213, 0.25); padding-top: 0.9rem; font-family: var(--mono); font-size: 0.8rem; letter-spacing: 0.04em; }
+.tier .btn { border-color: rgba(238, 230, 213, 0.55); justify-self: start; }
+.tier .btn:hover { border-color: var(--moonglow); }
+@media (max-width: 860px) { .tiers { grid-template-columns: minmax(0, 1fr); } }
+
+/* about */
+.about { display: grid; grid-template-columns: minmax(0, 0.42fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; margin-bottom: clamp(2.5rem, 6vw, 4rem); }
+.about-art { position: relative; aspect-ratio: 1; width: 100%; max-width: 300px; border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; }
+.about-art .mono { font-family: var(--display); font-style: italic; font-size: clamp(4rem, 9vw, 6rem); line-height: 1; color: var(--moonglow); }
+.about-art .phases { position: absolute; top: 12%; left: 50%; transform: translateX(-50%); display: flex; gap: 8px; }
+.about-art .phases .moon { width: 14px; animation: none; }
+.about-copy { display: grid; gap: 1rem; }
+.about-copy p:not(.eyebrow) { color: var(--mist); max-width: 60ch; }
+.approach { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 2.5rem); }
+.approach > div { border-top: 1px solid var(--gold); padding-top: 1.25rem; display: grid; gap: 0.75rem; align-content: start; }
+.approach p:not(.eyebrow) { color: var(--mist); }
+@media (max-width: 820px) { .approach { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { .about { grid-template-columns: minmax(0, 1fr); } .about-art { max-width: 200px; } }
+
+/* science */
+.axon { position: relative; height: 1px; background: var(--line); margin-bottom: 3rem; }
+.axon i { position: absolute; top: -2px; width: 5px; height: 5px; border-radius: 50%; background: var(--gold); opacity: 0.45; }
+.axon i:nth-child(1) { left: 25%; } .axon i:nth-child(2) { left: 50%; } .axon i:nth-child(3) { left: 75%; }
+.axon b { position: absolute; top: -3.5px; left: 0; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px rgba(201, 162, 78, 0.18); animation: fire 4.2s cubic-bezier(.55,0,.45,1) infinite; }
+@keyframes fire { 0% { left: 0; opacity: 0; } 8% { opacity: 1; } 92% { opacity: 1; } 100% { left: calc(100% - 8px); opacity: 0; } }
+.science { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.sci { background: var(--night); border: 1px solid var(--line-soft); padding: 1.75rem; display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 1.5rem; align-items: center; }
+.sci .ill { width: 150px; height: 94px; }
+.sci h3 { font-size: 1.45rem; margin-bottom: 0.5rem; }
+.sci p { color: var(--mist); }
+.sci .term { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.35rem; }
+@media (max-width: 900px) { .science { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 480px) { .sci { grid-template-columns: minmax(0, 1fr); } }
+.jag { animation: jagOut 6s ease-in-out infinite; }
+.calm, .calm-label { opacity: 0; animation: calmIn 6s ease-in-out infinite; }
+@keyframes jagOut { 0%, 30% { opacity: 1; } 45%, 85% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes calmIn { 0%, 30% { opacity: 0; } 45%, 85% { opacity: 1; } 100% { opacity: 0; } }
+.wline { stroke-dasharray: 64; stroke-dashoffset: 64; animation: write 7s ease-in-out infinite; }
+.wline:nth-of-type(2) { animation-delay: .5s; } .wline:nth-of-type(3) { animation-delay: 1s; } .wline:nth-of-type(4) { animation-delay: 1.5s; } .wline:nth-of-type(5) { animation-delay: 2s; }
+@keyframes write { 0% { stroke-dashoffset: 64; } 18% { stroke-dashoffset: 0; } 80% { stroke-dashoffset: 0; opacity: 1; } 95% { opacity: 0; } 100% { stroke-dashoffset: 64; opacity: 0; } }
+.pulse { animation: travel 1.8s linear infinite; }
+.pulse.p2 { animation-delay: 0.9s; }
+@keyframes travel { 0% { transform: translateX(0); opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { transform: translateX(80px); opacity: 0; } }
+.strengthen { animation: strengthen 9s ease-in-out infinite; }
+@keyframes strengthen { 0% { stroke-width: 1; } 70%, 90% { stroke-width: 3.4; } 100% { stroke-width: 1; } }
+.node { animation: twinkle 3.2s ease-in-out infinite; }
+.node.n2 { animation-delay: .8s; } .node.n3 { animation-delay: 1.6s; } .node.n4 { animation-delay: 2.4s; }
+
+/* kind words (turn on once real client words exist) */
+.quotes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.quotes blockquote { margin: 0; border: 1px solid var(--line-soft); padding: 1.75rem; font-family: var(--display); font-style: italic; font-size: 1.3rem; line-height: 1.4; }
+.quotes cite { display: block; margin-top: 1rem; font-family: var(--mono); font-style: normal; font-size: 0.8rem; color: var(--mist); }
+@media (max-width: 700px) { .quotes { grid-template-columns: minmax(0, 1fr); } }
+
+/* faq */
+.faq-groups { display: grid; gap: clamp(2rem, 4vw, 3rem); }
+.faq-group { display: grid; grid-template-columns: minmax(0, 0.3fr) minmax(0, 1fr); gap: 0.5rem 2.5rem; align-items: start; }
+.faq-group > h3 { font-size: 1.35rem; padding-top: 1.15rem; color: var(--gold); }
+.faq-list details { border-top: 1px solid var(--line-soft); }
+.faq-list details:last-child { border-bottom: 1px solid var(--line-soft); }
+summary { list-style: none; cursor: pointer; padding: 1.15rem 0; display: flex; justify-content: space-between; gap: 1rem; font-family: var(--display); font-size: 1.25rem; line-height: 1.3; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-family: var(--mono); color: var(--gold); flex: none; }
+details[open] summary::after { content: "\2212"; }
+details p { color: var(--mist); padding-bottom: 1.3rem; max-width: 62ch; }
+@media (max-width: 760px) { .faq-group { grid-template-columns: minmax(0, 1fr); } .faq-group > h3 { padding-top: 0; } }
+
+footer { border-top: 1px solid var(--line-soft); padding-block: 2.5rem 3rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; color: var(--mist); font-size: 0.9rem; }
+footer .wordmark { font-size: 1.3rem; }
+footer .fine { max-width: 50ch; display: grid; gap: 0.5rem; }
+footer strong { color: var(--moonglow); font-weight: 500; }
+
+/* opening gate */
+.gate { position: fixed; inset: 0; z-index: 100; background: var(--midnight); display: grid; place-items: center; text-align: center; padding: env(safe-area-inset-top, 0px) max(16px, env(safe-area-inset-right, 0px)) env(safe-area-inset-bottom, 0px) max(16px, env(safe-area-inset-left, 0px)); }
+.gate-inner { display: grid; gap: 1rem; justify-items: center; max-width: 34rem; }
+.gate-moon { width: 72px; }
+.gate h1 { font-style: italic; font-size: clamp(2.6rem, 9vw, 4.5rem); line-height: 0.98; }
+.gate-when { font-family: var(--display); font-size: 1.35rem; color: var(--gold); }
+.gate-count { font-family: var(--mono); font-size: 1.05rem; letter-spacing: 0.08em; color: var(--moonglow); font-variant-numeric: tabular-nums; min-height: 1.5em; }
+.gate strong { color: var(--moonglow); font-weight: 500; }
+body.gated { overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .calm, .calm-label { opacity: 1; }
+  .jag { opacity: 0.2; }
+  .wline { stroke-dashoffset: 0; }
+  .node { opacity: 1; }
+  .axon b { left: 50%; }
+}
+</style>
+
+<div class="gate" id="gate" hidden>
+  <div class="gate-inner">
+    <span class="moon gibbous gate-moon" aria-hidden="true"><span class="lit"></span></span>
+    <p class="eyebrow">Opening soon</p>
+    <h1>Melissa's Moonstead</h1>
+    <p class="gate-when" id="gate-when">Opens at 4:30 am Eastern.</p>
+    <p class="gate-count" id="gate-count" aria-live="off"></p>
+    <p class="hint">Astrology readings and journals, structured by neuroscience and psychology. Follow <strong data-config="instagram">@melissamoonstead</strong> for the launch.</p>
+  </div>
+</div>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="top-row">
+      <a class="wordmark" href="#top" id="top">Melissa's Moonstead</a>
+      <nav class="desktop-nav" aria-label="Sections">
+        <a href="#readings">Readings</a>
+        <a href="#how">How it works</a>
+        <a href="#journal">Journal</a>
+        <a href="#profections">Profections</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="top-actions">
+        <a class="btn btn-primary btn-small" href="#book">Book</a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-label">Menu</span></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Sections" hidden>
+      <a href="#readings">Readings</a>
+      <a href="#how">How it works</a>
+      <a href="#book">Book</a>
+      <a href="#journal">Journal</a>
+      <a href="#profections">Profection finder</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <p class="eyebrow">Astrology · Shadow work · Neuroscience and psychology structured journaling</p>
+      <h1><span>Melissa's</span> <span class="moons">Moonstead</span></h1>
+      <p class="sub">Astrology and reflection</p>
+      <p class="lede">Hellenistic timing and modern depth, in readings and journal prompts built around your chart and structured by neuroscience and psychology. Not sure what to ask? The guided questions do the work for you.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#book">Book a reading</a>
+        <a class="btn" href="#readings">See readings</a>
+      </div>
+    </div>
+    <div class="hero-moon" aria-hidden="true">
+      <div class="ring"></div>
+      <div class="ring inner"></div>
+      <div id="ticks"></div>
+      <div class="orbit"></div>
+      <div class="disc"><div class="shade"></div></div>
+      <svg class="hero-net ill" viewBox="0 0 100 100">
+        <g class="s-soft">
+          <line x1="88" y1="6" x2="97" y2="15"/><line x1="97" y1="15" x2="104" y2="8"/><line x1="97" y1="15" x2="103" y2="26"/>
+          <line x1="-4" y1="84" x2="6" y2="93"/><line x1="6" y1="93" x2="-2" y2="102"/><line x1="6" y1="93" x2="17" y2="101"/>
+        </g>
+        <circle class="f-gold twinkle" cx="88" cy="6" r="1.1"/>
+        <circle class="f-moon twinkle" cx="97" cy="15" r="1.5" style="animation-delay:.9s"/>
+        <circle class="f-gold twinkle" cx="104" cy="8" r="1" style="animation-delay:1.8s"/>
+        <circle class="f-gold twinkle" cx="103" cy="26" r="1" style="animation-delay:2.6s"/>
+        <circle class="f-gold twinkle" cx="-4" cy="84" r="1" style="animation-delay:.4s"/>
+        <circle class="f-moon twinkle" cx="6" cy="93" r="1.5" style="animation-delay:1.3s"/>
+        <circle class="f-gold twinkle" cx="-2" cy="102" r="1" style="animation-delay:2.2s"/>
+        <circle class="f-gold twinkle" cx="17" cy="101" r="1.1" style="animation-delay:3s"/>
+      </svg>
+      <div class="moon-caption">Twelve houses · one moon</div>
+    </div>
+  </div>
+
+  <section id="readings" aria-labelledby="readings-h">
+    <div class="section-head">
+      <p class="eyebrow">Readings</p>
+      <h2 id="readings-h">Prepared for you, sent to you</h2>
+      <p class="lede">Every reading is written ahead of time from your chart and your answers to a few guided questions, then emailed to you as a PDF. You never have to show up with the perfect question.</p>
+    </div>
+    <div class="readings">
+      <article class="reading">
+        <div class="reading-top">
+          <div><h3>Natal chart</h3><p class="price">$50</p></div>
+          <svg class="ill" viewBox="0 0 120 120" aria-hidden="true">
+            <g class="spin-slow">
+              <circle class="s" cx="60" cy="60" r="50"/>
+              <circle class="s-soft" cx="60" cy="60" r="34"/>
+              <g class="s-soft">
+                <line x1="60" y1="26" x2="60" y2="10"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(30 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(60 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(90 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(120 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(150 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(180 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(210 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(240 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(270 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(300 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(330 60 60)"/>
+              </g>
+              <circle class="f-copper" cx="60" cy="18" r="3.5"/>
+              <circle class="f-gold" cx="96.4" cy="81" r="3"/>
+              <circle class="f-moon" cx="27" cy="79" r="3"/>
+            </g>
+            <circle class="f-moon" cx="60" cy="60" r="2"/>
+          </svg>
+        </div>
+        <p>Your foundation. How each planet in your chart works for you, and the story your houses tell about where your life wants to go.</p>
+        <p class="good-for"><b>Good for</b>Your first reading, or understanding why you are the way you are.</p>
+        <p class="needs">Best with your birth time</p>
+        <div class="card-foot">
+          <p class="card-meta"><span>PDF, 2–5 pages</span><span>3–5 business days</span></p>
+          <button class="btn btn-small" type="button" data-book="natal">Book this</button>
+        </div>
+      </article>
+      <article class="reading">
+        <div class="reading-top">
+          <div><h3>Profection year</h3><p class="price">$30</p></div>
+          <svg class="ill" viewBox="0 0 120 120" aria-hidden="true">
+            <circle class="s" cx="60" cy="60" r="50"/>
+            <circle class="s-soft" cx="60" cy="60" r="34"/>
+            <g class="s-soft">
+              <line x1="60" y1="26" x2="60" y2="10" transform="rotate(15 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(45 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(75 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(105 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(135 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(165 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(195 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(225 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(255 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(285 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(315 60 60)"/><line x1="60" y1="26" x2="60" y2="10" transform="rotate(345 60 60)"/>
+            </g>
+            <g class="step-house">
+              <path class="f-gold" d="M47.06 11.70 A50 50 0 0 1 72.94 11.70 L68.80 27.16 A34 34 0 0 0 51.20 27.16 Z"/>
+            </g>
+            <circle class="f-moon" cx="60" cy="60" r="2"/>
+          </svg>
+        </div>
+        <p>Which house and which planet are running your current year, what themes it brings forward, and what it's asking of you.</p>
+        <p class="good-for"><b>Good for</b>Knowing what this year of your life is about.</p>
+        <p class="needs">Needs your birth time</p>
+        <div class="card-foot">
+          <p class="card-meta"><span>PDF, 2–5 pages</span><span>3–5 business days</span></p>
+          <button class="btn btn-small" type="button" data-book="profection">Book this</button>
+        </div>
+      </article>
+      <article class="reading">
+        <div class="reading-top">
+          <div><h3>Transits</h3><p class="price">From $25</p></div>
+          <svg class="ill" viewBox="0 0 120 120" aria-hidden="true">
+            <circle class="s-soft" cx="60" cy="60" r="50" stroke-dasharray="2 4"/>
+            <circle class="s" cx="60" cy="60" r="34"/>
+            <circle class="f-moon" cx="60" cy="38" r="2.5"/>
+            <circle class="f-gold" cx="79" cy="71" r="2.5"/>
+            <circle class="f-gold" cx="42" cy="70" r="2.5"/>
+            <g class="orbit-planet"><circle class="f-copper" cx="60" cy="10" r="4.5"/></g>
+            <circle class="f-moon" cx="60" cy="60" r="2"/>
+          </svg>
+        </div>
+        <p>What is moving through your chart in the months ahead, which areas of life it touches, and when each one peaks.</p>
+        <ul class="price-list">
+          <li><span>1 month</span><span>$25</span></li>
+          <li><span>Quarterly, 3 months</span><span>$50</span></li>
+          <li><span>Annual, 12 months</span><span>$100</span></li>
+        </ul>
+        <p class="good-for"><b>Good for</b>Timing a decision, or seeing what's coming up.</p>
+        <p class="needs ok">Works with or without a birth time</p>
+        <div class="card-foot">
+          <p class="card-meta"><span>PDF, 2–5 pages</span><span>3–5 business days</span></p>
+          <button class="btn btn-small" type="button" data-book="transits">Book this</button>
+        </div>
+      </article>
+      <article class="reading">
+        <div class="reading-top">
+          <div><h3>Synastry</h3><p class="price">$100</p></div>
+          <svg class="ill" viewBox="0 0 120 120" aria-hidden="true">
+            <g class="drift-l">
+              <circle class="s" cx="44" cy="60" r="32"/>
+              <circle class="f-gold" cx="30" cy="48" r="2.5"/>
+              <circle class="f-gold" cx="34" cy="76" r="2.5"/>
+            </g>
+            <g class="drift-r">
+              <circle class="s" cx="76" cy="60" r="32"/>
+              <circle class="f-copper" cx="92" cy="46" r="2.5"/>
+              <circle class="f-copper" cx="88" cy="78" r="2.5"/>
+            </g>
+            <circle class="f-moon twinkle" cx="60" cy="60" r="3.5"/>
+          </svg>
+        </div>
+        <p>How two charts meet: where you click, where you clash, and what the two of you build together. Same price whether you're dating, in an established relationship, or married. Tell me which when you book and I'll shape the reading around it.</p>
+        <p class="good-for"><b>Good for</b>Understanding a relationship, at any stage.</p>
+        <p class="needs">Needs birth details for both people</p>
+        <div class="card-foot">
+          <p class="card-meta"><span>PDF, 2–5 pages</span><span>3–5 business days</span></p>
+          <button class="btn btn-small" type="button" data-book="synastry">Book this</button>
+        </div>
+      </article>
+    </div>
+    <div class="urgent" aria-labelledby="urgent-h">
+      <svg class="ill urgent-ill" viewBox="0 0 120 120" aria-hidden="true">
+        <circle class="dial" cx="60" cy="60" r="50"/>
+        <line class="tick-s" x1="60" y1="14" x2="60" y2="20" transform="rotate(0 60 60)"/><line class="tick-s" x1="60" y1="14" x2="60" y2="20" transform="rotate(30 60 60)"/><line class="tick-s" x1="60" y1="14" x2="60" y2="20" transform="rotate(60 60 60)"/><line class="tick-s" x1="60" y1="14" x2="60" y2="20" transform="rotate(90 60 60)"/><line class="tick-s" x1="60" y1="14" x2="60" y2="20" transform="rotate(120 60 60)"/><line class="tick-s" x1="60" y1="14" x2="60" y2="20" transform="rotate(150 60 60)"/><line class="tick-s" x1="60" y1="14" x2="60" y2="20" transform="rotate(180 60 60)"/><line class="tick-s" x1="60" y1="14" x2="60" y2="20" transform="rotate(210 60 60)"/><line class="tick-s" x1="60" y1="14" x2="60" y2="20" transform="rotate(240 60 60)"/><line class="tick-s" x1="60" y1="14" x2="60" y2="20" transform="rotate(270 60 60)"/><line class="tick-s" x1="60" y1="14" x2="60" y2="20" transform="rotate(300 60 60)"/><line class="tick-s" x1="60" y1="14" x2="60" y2="20" transform="rotate(330 60 60)"/>
+        <g class="sweep"><line class="hand" x1="60" y1="60" x2="60" y2="24"/></g>
+        <circle class="f-moon" cx="60" cy="60" r="3.5"/>
+      </svg>
+      <div class="urgent-copy">
+        <p class="eyebrow">Urgent</p>
+        <h3 id="urgent-h">Same-day reading</h3>
+        <p>One question you need answered today, like a decision with a deadline. Book and pay by 12 pm Eastern and your PDF arrives by 10 pm Eastern that same day.</p>
+        <p class="urgent-note">Not for medical, legal, or safety emergencies. If you're in crisis, call or text 988.</p>
+        <p class="urgent-full-msg" hidden>Today's same-day spots are full. Book a regular reading, or check back tomorrow.</p>
+      </div>
+      <div class="urgent-buy">
+        <p class="urgent-price">$100</p>
+        <button class="btn btn-small" type="button" id="urgent-btn" data-book="urgent">Book same-day</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-h">
+    <div class="section-head">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-h">From your question to your PDF</h2>
+    </div>
+    <ol class="steps">
+      <li>
+        <div class="step-label"><span class="moon new" aria-hidden="true"><span class="lit"></span></span><span class="eyebrow">Step 1</span></div>
+        <h3>Choose and ask</h3>
+        <p>Pick your reading, answer a few quick questions, and add anything you want me to focus on.</p>
+      </li>
+      <li>
+        <div class="step-label"><span class="moon crescent" aria-hidden="true"><span class="lit"></span></span><span class="eyebrow">Step 2</span></div>
+        <h3>Get your invoice</h3>
+        <p>Your summary and invoice arrive in your inbox as soon as you send your request.</p>
+      </li>
+      <li>
+        <div class="step-label"><span class="moon gibbous" aria-hidden="true"><span class="lit"></span></span><span class="eyebrow">Step 3</span></div>
+        <h3>Pay</h3>
+        <p>Pay with <span data-pay-methods>Cash App or PayPal</span> and put your order number in the note. Apple Cash is available on request.</p>
+      </li>
+      <li>
+        <div class="step-label"><span class="moon full" aria-hidden="true"><span class="lit"></span></span><span class="eyebrow">Step 4</span></div>
+        <h3>Receive your reading</h3>
+        <p>Once payment arrives, your 2–5 page PDF is emailed to you within 3–5 business days, or the same day for urgent readings.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="book" aria-labelledby="book-h">
+    <div class="section-head">
+      <p class="eyebrow">Book</p>
+      <h2 id="book-h">Book a reading or journal</h2>
+      <p class="lede">Not sure which one? Choose "Help me choose" and answer a few questions. When you send your request, your invoice arrives by email right away.</p>
+    </div>
+    <form class="booking" id="book-form" novalidate>
+      <div class="book-steps">
+        <fieldset class="step-box">
+          <legend>What would you like?</legend>
+          <div>
+            <label for="f-product">Reading or journal</label>
+            <select id="f-product">
+              <option value="">Choose one</option>
+              <option value="help">Help me choose</option>
+              <optgroup label="Readings">
+                <option value="natal">Natal chart · $50</option>
+                <option value="profection">Profection year · $30</option>
+                <option value="transits">Transits · from $25</option>
+                <option value="synastry">Synastry · $100</option>
+                <option value="urgent">Same-day reading · $100</option>
+              </optgroup>
+              <optgroup label="Journals">
+                <option value="journal-new">New Moon journal · from $12</option>
+                <option value="journal-half">Half Moon journal · from $18</option>
+                <option value="journal-full">Full Moon journal · from $25</option>
+              </optgroup>
+            </select>
+          </div>
+          <div id="opt-length" hidden>
+            <label for="f-length">How far ahead should I look?</label>
+            <select id="f-length"></select>
+          </div>
+          <div id="opt-plan" hidden>
+            <label for="f-plan">One month or three?</label>
+            <select id="f-plan"></select>
+          </div>
+          <div id="opt-areas" hidden>
+            <label id="areas-label">Which parts of your life?</label>
+            <div class="chips area-chips" id="f-areas" role="group" aria-labelledby="areas-label" tabindex="-1"></div>
+            <p class="hint" id="areas-hint">Choose one or two.</p>
+          </div>
+          <div id="opt-relationship" hidden>
+            <label for="f-relationship">What kind of relationship is it?</label>
+            <select id="f-relationship"></select>
+          </div>
+        </fieldset>
+
+        <fieldset class="step-box" id="step-context" hidden>
+          <legend>A little context</legend>
+          <div class="field-grid">
+            <div>
+              <label for="f-mind">What's on your mind?</label>
+              <select id="f-mind"></select>
+            </div>
+            <div>
+              <label for="f-situation">What's going on right now?</label>
+              <select id="f-situation"></select>
+            </div>
+            <div>
+              <label for="f-goal">What do you want to walk away with?</label>
+              <select id="f-goal"></select>
+            </div>
+            <div>
+              <label for="f-knowledge">How well do you know your chart?</label>
+              <select id="f-knowledge"></select>
+            </div>
+          </div>
+          <div class="suggest" id="suggest" hidden aria-live="polite"></div>
+        </fieldset>
+
+        <fieldset class="step-box">
+          <legend>Your question</legend>
+          <div>
+            <label for="f-question"><span id="f-question-label">What would you like me to focus on?</span> <span class="opt" id="f-question-opt">(optional)</span></label>
+            <textarea id="f-question" placeholder="I'm deciding whether to change jobs this year. What does my chart say about timing?"></textarea>
+            <p class="hint">The more you share, the more specific I can be.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="step-box">
+          <legend>Your details</legend>
+          <div class="field-grid">
+            <div>
+              <label for="f-name">Your name</label>
+              <input type="text" id="f-name" autocomplete="given-name" placeholder="Jordan">
+            </div>
+            <div>
+              <label for="f-email">Email for your invoice and PDF</label>
+              <input type="email" id="f-email" autocomplete="email" inputmode="email" placeholder="name@email.com">
+            </div>
+          </div>
+          <div class="subgroup" id="birth-group" hidden>
+            <p class="subgroup-title">Your birth details</p>
+            <div class="field-grid">
+              <div>
+                <label for="f-bdate">Birth date</label>
+                <input type="date" id="f-bdate">
+              </div>
+              <div>
+                <label for="f-bcert">How sure are you of your birth time?</label>
+                <select id="f-bcert"></select>
+              </div>
+              <div id="btime-wrap" hidden>
+                <label for="f-btime">Birth time</label>
+                <input type="time" id="f-btime">
+              </div>
+              <div>
+                <label for="f-bplace">Birth city</label>
+                <input type="text" id="f-bplace" placeholder="Baltimore, Maryland">
+              </div>
+            </div>
+          </div>
+          <div class="subgroup" id="partner-group" hidden>
+            <p class="subgroup-title">Their birth details</p>
+            <div class="field-grid">
+              <div class="wide">
+                <label for="f-pname">Their first name <span class="opt">(optional)</span></label>
+                <input type="text" id="f-pname" placeholder="Sam">
+              </div>
+              <div>
+                <label for="f-pdate">Birth date</label>
+                <input type="date" id="f-pdate">
+              </div>
+              <div>
+                <label for="f-pcert">How sure are you of their birth time?</label>
+                <select id="f-pcert"></select>
+              </div>
+              <div id="ptime-wrap" hidden>
+                <label for="f-ptime">Birth time</label>
+                <input type="time" id="f-ptime">
+              </div>
+              <div>
+                <label for="f-pplace">Birth city</label>
+                <input type="text" id="f-pplace" placeholder="Atlanta, Georgia">
+              </div>
+            </div>
+          </div>
+        </fieldset>
+      </div>
+
+      <aside class="summary-panel" aria-labelledby="panel-title">
+        <div class="progress" id="progress">
+          <div class="pmoon" aria-hidden="true"><div class="shade" id="pmoon-shade"></div></div>
+          <p class="progress-text" id="progress-text">Nothing filled in yet</p>
+        </div>
+        <h3 class="panel-title" id="panel-title">Review and send</h3>
+        <div id="sum-body" aria-live="polite"></div>
+        <div id="panel-send">
+          <label class="check"><input type="checkbox" id="f-agree"><span>I understand that my reading starts once payment arrives, refunds are available only before work begins, and readings are for reflection, not medical, legal, or financial advice.</span></label>
+          <p class="form-error" id="send-error" role="alert"></p>
+          <button class="btn btn-primary" id="send-btn" type="submit">Send my request</button>
+          <p class="hint" id="send-note">After you send, you may see a quick "I'm not a robot" check. Then your invoice appears here and in your inbox.</p>
+        </div>
+      </aside>
+      <div id="payload" hidden></div>
+      <div class="hp" aria-hidden="true"><label for="hp-field">Leave this empty</label><input type="text" id="hp-field" name="_honey" tabindex="-1" autocomplete="off"></div>
+    </form>
+  </section>
+
+  <section id="journal" aria-labelledby="journal-h">
+    <div class="section-head">
+      <p class="eyebrow">Monthly journal</p>
+      <h2 id="journal-h">Journal with the sky</h2>
+      <p class="lede">Shadow work and reflection prompts, chosen by life area or by a placement in your chart and structured by neuroscience and psychology. Try one, then pick your style.</p>
+    </div>
+
+    <div class="sample">
+      <div class="sub-head">
+        <h3>Try a sample prompt</h3>
+      </div>
+      <div class="chip-groups">
+        <div>
+          <p class="chip-label">By life area</p>
+          <div class="chips" id="chips-area"></div>
+        </div>
+        <div>
+          <p class="chip-label">By placement</p>
+          <div class="chips" id="chips-placement"></div>
+        </div>
+      </div>
+      <div class="prompt-card" aria-live="polite">
+        <p class="eyebrow" id="prompt-label">Sample prompt · Childhood</p>
+        <p class="prompt-text" id="prompt-text"></p>
+        <div class="brain-note">
+          <svg class="ill" viewBox="0 0 40 40" aria-hidden="true">
+            <g class="s-soft"><line x1="20" y1="20" x2="6" y2="8"/><line x1="20" y1="20" x2="34" y2="10"/><line x1="20" y1="20" x2="8" y2="32"/><line x1="20" y1="20" x2="33" y2="31"/></g>
+            <circle class="f-copper" cx="20" cy="20" r="5"/>
+            <circle class="f-gold twinkle" cx="6" cy="8" r="1.8"/>
+            <circle class="f-gold twinkle" cx="34" cy="10" r="1.8" style="animation-delay:.9s"/>
+            <circle class="f-gold twinkle" cx="8" cy="32" r="1.8" style="animation-delay:1.8s"/>
+            <circle class="f-gold twinkle" cx="33" cy="31" r="1.8" style="animation-delay:2.7s"/>
+          </svg>
+          <div>
+            <p class="eyebrow">The science</p>
+            <p id="prompt-note"></p>
+          </div>
+        </div>
+      </div>
+      <p class="care">These prompts are for reflection and self-understanding. They aren't a substitute for therapy or mental health care. If a prompt brings up more than you can hold on your own, reach out to a mental health professional.</p>
+    </div>
+
+    <div class="sub-head">
+      <h3>Choose your style</h3>
+      <p class="lede">Priced by how personal each one is. Every style comes as a single month, or as a 3-month package paid upfront that saves you about 15%.</p>
+    </div>
+    <div class="tiers">
+      <article class="tier t1">
+        <div class="moon new" aria-hidden="true"><span class="lit"></span></div>
+        <div>
+          <h3>New Moon</h3>
+          <p class="tier-sub">The monthly sky</p>
+        </div>
+        <p>Prompts written for everyone, themed on the month's sign season, new moon, and full moon.</p>
+        <p class="tier-incl">6–8 prompts for the month's new and full moon</p>
+        <div class="tier-price">
+          <p><span class="amt">$12</span><span class="per">one month</span></p>
+          <p><span class="amt">$30</span><span class="per">for 3 months, paid upfront</span></p>
+          <p class="per-note">$10 a month, about 15% off</p>
+        </div>
+        <p class="tier-foot">No birth details needed</p>
+        <button class="btn btn-small" type="button" data-book="journal-new">Choose New Moon</button>
+      </article>
+      <article class="tier t2">
+        <div class="moon half" aria-hidden="true"><span class="lit"></span></div>
+        <div>
+          <h3>Half Moon</h3>
+          <p class="tier-sub">Your focus</p>
+        </div>
+        <p>Choose one or two parts of your life, like money or relationships, and get prompts written around them.</p>
+        <p class="tier-incl">8 prompts across your one or two areas</p>
+        <div class="tier-price">
+          <p><span class="amt">$18</span><span class="per">one month</span></p>
+          <p><span class="amt">$45</span><span class="per">for 3 months, paid upfront</span></p>
+          <p class="per-note">$15 a month, about 15% off</p>
+        </div>
+        <p class="tier-foot">You choose your areas</p>
+        <button class="btn btn-small" type="button" data-book="journal-half">Choose Half Moon</button>
+      </article>
+      <article class="tier t3">
+        <div class="moon full" aria-hidden="true"><span class="lit"></span></div>
+        <div>
+          <h3>Full Moon</h3>
+          <p class="tier-sub">Your profection month</p>
+        </div>
+        <p>Prompts themed to your monthly profection house and its ruler, inside your profection year. Your journaling follows what your own chart is activating.</p>
+        <p class="tier-incl">8 prompts plus a one-page overview of your profection month</p>
+        <div class="tier-price">
+          <p><span class="amt">$25</span><span class="per">one month</span></p>
+          <p><span class="amt">$63</span><span class="per">for 3 months, paid upfront</span></p>
+          <p class="per-note">$21 a month, about 15% off</p>
+        </div>
+        <p class="tier-foot">Needs your birth time</p>
+        <button class="btn btn-small" type="button" data-book="journal-full">Choose Full Moon</button>
+      </article>
+    </div>
+    <p class="note-line">Sets are emailed as a PDF. A single month arrives within 3–5 business days of payment. A 3-month package starts the same way, then arrives on the 1st of each of the next two months.</p>
+  </section>
+
+  <section id="profections" aria-labelledby="prof-h">
+    <div class="prof">
+      <div>
+        <div class="section-head" style="margin-bottom:0">
+          <p class="eyebrow">Free tool · Hellenistic timing</p>
+          <h2 id="prof-h">Find your profection year</h2>
+          <p class="lede">Every birthday, the focus of your chart moves forward one house. At birth you start in the 1st house, at 1 you move to the 2nd, and the cycle repeats every 12 years. The house you land on, and the planet that rules it, set the themes of your year.</p>
+        </div>
+        <ol>
+          <li><span>01</span>Enter the age you are now.</li>
+          <li><span>02</span>Add your rising sign if you know it, to find the lord of your year.</li>
+          <li><span>03</span>Your year runs from one birthday to the next.</li>
+        </ol>
+      </div>
+      <div class="prof-tool">
+        <div class="prof-inputs">
+          <div>
+            <label for="age">Your age</label>
+            <input type="number" id="age" min="0" max="120" step="1" value="30" inputmode="numeric">
+          </div>
+          <div>
+            <label for="rising">Rising sign</label>
+            <select id="rising">
+              <option value="">I don't know it</option>
+            </select>
+          </div>
+        </div>
+        <p class="field-error" id="age-error" hidden>Enter an age between 0 and 120.</p>
+        <div class="prof-out" aria-live="polite">
+          <div class="house-strip" id="house-strip" aria-hidden="true"></div>
+          <p class="prof-house" id="prof-house">7th house year</p>
+          <p id="prof-theme"></p>
+          <p class="prof-lord" id="prof-lord"></p>
+          <p class="prof-hint" id="prof-hint">Showing age 30 as an example. Change it to see yours.</p>
+        </div>
+        <div class="prof-cta">
+          <p>Want the full story of your year?</p>
+          <button class="btn btn-primary" type="button" data-book="profection">Book a profection reading · $30</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-h">
+    <div class="about">
+      <div class="about-art" aria-hidden="true">
+        <div class="phases">
+          <span class="moon new"><span class="lit"></span></span>
+          <span class="moon crescent"><span class="lit"></span></span>
+          <span class="moon half"><span class="lit"></span></span>
+          <span class="moon gibbous"><span class="lit"></span></span>
+          <span class="moon full"><span class="lit"></span></span>
+        </div>
+        <span class="mono">M</span>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">About me</p>
+        <h2 id="about-h">Hi, I'm Melissa</h2>
+        <p>I'm a self-taught astrologer with a B.S. and a concentration in neuroscience. In college I worked in a neuroscience research lab, and I still read charts the way I learned to read data: find the pattern, check it against what's actually happening in your life, then ask what would help.</p>
+        <p>I study Hellenistic, traditional, and modern astrology and use all three in my readings. Every reading is written by me, for you, from your chart and your answers.</p>
+      </div>
+    </div>
+    <div class="approach">
+      <div>
+        <p class="eyebrow">Hellenistic</p>
+        <h3>The when</h3>
+        <p>Sect, profections, and time-lords show which part of your chart is active right now and which planet is running the year.</p>
+      </div>
+      <div>
+        <p class="eyebrow">Modern</p>
+        <h3>The why</h3>
+        <p>Psychological astrology looks at what a placement asks of you, where it shows up in your life, and how you grow through it.</p>
+      </div>
+      <div>
+        <p class="eyebrow">Neuroscience and psychology structured</p>
+        <h3>The structure</h3>
+        <p>Every prompt follows what neuroscience and psychology show about how people change: name the pattern, notice where it shows up, then practice a new response. <a href="#science">See why it works</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="science" aria-labelledby="science-h">
+    <div class="axon" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+    <div class="section-head">
+      <p class="eyebrow">Why it works</p>
+      <h2 id="science-h">Your chart shows the pattern. Your brain is where it changes.</h2>
+      <p class="lede">Four ideas from neuroscience and psychology structure every prompt I write. Astrology gives us the language for your patterns; these give the practice its structure.</p>
+    </div>
+    <div class="science">
+      <article class="sci">
+        <svg class="ill" viewBox="0 0 160 100" aria-hidden="true">
+          <polyline class="s jag" points="8,50 20,28 30,72 40,22 50,76 60,30 70,70 80,36 90,62 100,42 110,58 120,46 132,53 152,50"/>
+          <path class="s-moon calm" d="M8 50 C 36 36, 56 64, 80 50 S 124 36, 152 50"/>
+          <text class="label calm-label" x="80" y="92" text-anchor="middle">"I feel anxious"</text>
+        </svg>
+        <div>
+          <p class="term">Affect labeling</p>
+          <h3>Name it</h3>
+          <p>In brain imaging studies, simply putting a feeling into words reduced activity in the amygdala, the brain's alarm center. Naming is the first move in every prompt.</p>
+        </div>
+      </article>
+      <article class="sci">
+        <svg class="ill" viewBox="0 0 160 100" aria-hidden="true">
+          <rect class="s-soft" x="40" y="8" width="80" height="84" rx="2"/>
+          <line class="s-moon wline" x1="52" y1="26" x2="108" y2="26"/>
+          <line class="s-moon wline" x1="52" y1="38" x2="100" y2="38"/>
+          <line class="s-moon wline" x1="52" y1="50" x2="108" y2="50"/>
+          <line class="s-moon wline" x1="52" y1="62" x2="94" y2="62"/>
+          <line class="s-moon wline" x1="52" y1="74" x2="104" y2="74"/>
+          <circle class="f-copper twinkle" cx="126" cy="20" r="2.5"/>
+          <circle class="f-gold twinkle" cx="134" cy="34" r="1.6" style="animation-delay:1.2s"/>
+        </svg>
+        <div>
+          <p class="term">Expressive writing</p>
+          <h3>Write it</h3>
+          <p>Psychologist James Pennebaker's research found that writing about hard experiences, even for a few short sessions, was linked with better wellbeing over time.</p>
+        </div>
+      </article>
+      <article class="sci">
+        <svg class="ill" viewBox="0 0 160 100" aria-hidden="true">
+          <g class="s">
+            <line x1="22" y1="44" x2="8" y2="30"/><line x1="22" y1="52" x2="6" y2="60"/><line x1="26" y1="56" x2="18" y2="74"/>
+            <line x1="140" y1="44" x2="154" y2="32"/><line x1="140" y1="54" x2="154" y2="66"/><line x1="136" y1="57" x2="142" y2="76"/>
+          </g>
+          <line class="s strengthen" x1="34" y1="50" x2="126" y2="50"/>
+          <circle class="f-copper" cx="28" cy="50" r="7"/>
+          <circle class="f-copper" cx="133" cy="50" r="7"/>
+          <circle class="f-moon pulse" cx="38" cy="50" r="2.6"/>
+          <circle class="f-moon pulse p2" cx="38" cy="50" r="2.6"/>
+        </svg>
+        <div>
+          <p class="term">Neuroplasticity</p>
+          <h3>Repeat it</h3>
+          <p>Neurons that fire together wire together. Each time you practice a new response, the pathway behind it gets easier to use. That's why the monthly journal keeps coming back to your themes.</p>
+        </div>
+      </article>
+      <article class="sci">
+        <svg class="ill" viewBox="0 0 160 100" aria-hidden="true">
+          <path class="s-soft" d="M40 70 C 20 70, 15 45, 30 35 C 32 18, 55 12, 70 18 C 85 8, 110 12, 118 28 C 135 30, 142 50, 130 62 C 128 75, 110 80, 98 74 L 92 84 L 86 75 C 70 80, 50 80, 40 70 Z"/>
+          <g class="s-soft">
+            <line x1="48" y1="38" x2="92" y2="30"/><line x1="92" y1="30" x2="116" y2="50"/><line x1="116" y1="50" x2="70" y2="58"/><line x1="70" y1="58" x2="48" y2="38"/><line x1="48" y1="38" x2="116" y2="50"/>
+          </g>
+          <circle class="f-gold node" cx="48" cy="38" r="4"/>
+          <circle class="f-gold node n2" cx="92" cy="30" r="4"/>
+          <circle class="f-gold node n3" cx="116" cy="50" r="4"/>
+          <circle class="f-gold node n4" cx="70" cy="58" r="4"/>
+        </svg>
+        <div>
+          <p class="term">Default mode network</p>
+          <h3>Reflect</h3>
+          <p>When you think about yourself, your past, or your future, a set of brain regions called the default mode network becomes more active. A good prompt gives that network somewhere to go.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="kind-words" aria-labelledby="kind-h" hidden>
+    <div class="section-head">
+      <p class="eyebrow">Kind words</p>
+      <h2 id="kind-h">From people I've read for</h2>
+    </div>
+    <div class="quotes">
+      <blockquote>[Paste a real client's words here, with their permission.]<cite>[First name or initial] · [Reading type]</cite></blockquote>
+      <blockquote>[Paste a real client's words here, with their permission.]<cite>[First name or initial] · [Reading type]</cite></blockquote>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-h">
+    <div class="section-head">
+      <p class="eyebrow">Questions</p>
+      <h2 id="faq-h">Good to know</h2>
+    </div>
+    <div class="faq-groups">
+      <div class="faq-group">
+        <h3>Booking and payment</h3>
+        <div class="faq-list">
+          <details>
+            <summary>How do I book?</summary>
+            <p>Choose a reading or journal in the booking form, answer a few quick questions, and send your request. Your summary and invoice arrive by email right away.</p>
+          </details>
+          <details>
+            <summary>How do I pay?</summary>
+            <p>With <span data-pay-methods>Cash App or PayPal</span>, using the links on your invoice. Prefer Apple Cash? Reply to your invoice email and I'll send you a request. Put your order number in the payment note so I can match it to your booking. I start your reading once your payment arrives.</p>
+          </details>
+          <details>
+            <summary>Can I buy a reading as a gift?</summary>
+            <p>Yes. Fill in their birth details, use your own email, and mention that it's a gift in the question box. I'll send the PDF to you so you can pass it on.</p>
+          </details>
+          <details>
+            <summary>What's your refund policy?</summary>
+            <p>You can get a full refund any time before I start your reading. Once I've started, readings aren't refundable, because each one is written for you.</p>
+          </details>
+        </div>
+      </div>
+      <div class="faq-group">
+        <h3>Your reading</h3>
+        <div class="faq-list">
+          <details>
+            <summary>What do I get, and how soon?</summary>
+            <p>A written PDF, usually 2 to 5 pages, sent to the email on your booking within 3 to 5 business days after payment. Need it sooner? A same-day reading is $100. I don't do live readings right now.</p>
+          </details>
+          <details>
+            <summary>How does a same-day reading work?</summary>
+            <p>It answers one question you need help with today, like a decision with a deadline. Book and pay by 12 pm Eastern and your PDF arrives by 10 pm Eastern that day. If you pay after 12 pm, it arrives by 10 pm the next day. Spots are limited each day, and when they're full the same-day option is greyed out. It isn't for medical, legal, or safety emergencies. If you're in crisis, call or text 988.</p>
+          </details>
+          <details>
+            <summary>Can I ask follow-up questions?</summary>
+            <p>Yes, one follow-up question within 7 days of getting your reading. If your question needs a fresh look at your chart, I'll let you know which reading fits it best.</p>
+          </details>
+          <details>
+            <summary>What if I don't know my birth time?</summary>
+            <p>I can still read your chart, but without a birth time I can't calculate your rising sign, your houses, or your profections. Natal, transit, and synastry readings will focus on your planets, signs, and aspects and will be more general. Profection readings and the Full Moon journal need a birth time. If the Moon changed signs on the day you were born, even your Moon sign can be uncertain.</p>
+          </details>
+          <details>
+            <summary>Is there anything you won't read for?</summary>
+            <p>Yes. I don't make predictions about health, death, pregnancy, or legal outcomes. Those questions belong with a doctor, a lawyer, or another professional.</p>
+          </details>
+          <details>
+            <summary>Do I need my partner's permission for a synastry reading?</summary>
+            <p>I read for the person who books. Your partner's birth details are used only for your reading and are never shared. If you can, let them know you're getting one.</p>
+          </details>
+          <details>
+            <summary>Which zodiac and house system do you use?</summary>
+            <p>The tropical zodiac with whole sign houses, the house system used in Hellenistic astrology.</p>
+          </details>
+        </div>
+      </div>
+      <div class="faq-group">
+        <h3>Journals</h3>
+        <div class="faq-list">
+          <details>
+            <summary>Which journal style should I pick?</summary>
+            <p>New Moon if you want a monthly ritual and would rather not share birth details. Half Moon if one or two parts of your life are on your mind. Full Moon if you know your birth time and want prompts tied to what your own chart is activating each month.</p>
+          </details>
+          <details>
+            <summary>When do prompts arrive?</summary>
+            <p>As a PDF in your email. A single month arrives within 3 to 5 business days after payment. A 3-month package starts the same way, then arrives on the 1st of each of the next two months.</p>
+          </details>
+          <details>
+            <summary>How do 3-month packages work, and can I cancel?</summary>
+            <p>You pay once for three months and get a new set each month, for about 15% less than buying single months. If you need to cancel, reply to any of my emails and I'll refund the months I haven't started.</p>
+          </details>
+          <details>
+            <summary>Is shadow work the same as therapy?</summary>
+            <p>No. The prompts are for reflection and self-understanding. They can bring up heavy things, so if you are working through something big, journaling works best alongside support from a mental health professional.</p>
+          </details>
+        </div>
+      </div>
+      <div class="faq-group">
+        <h3>My approach</h3>
+        <div class="faq-list">
+          <details>
+            <summary>What do neuroscience and psychology have to do with astrology?</summary>
+            <p>They answer different questions. Astrology is the language I use to explore your patterns and timing. Neuroscience and psychology don't prove astrology, and I don't claim they do. They structure the reflection practice, so the prompts follow how people actually notice and change their patterns.</p>
+          </details>
+          <details>
+            <summary>How do Hellenistic and modern astrology fit together?</summary>
+            <p>Hellenistic techniques are precise about timing and about how well each planet can do its job in your chart. Modern astrology is strong on the inner experience. I use the first to find what is active and the second to talk about what it means for you.</p>
+          </details>
+        </div>
+      </div>
+      <div class="faq-group">
+        <h3>Privacy</h3>
+        <div class="faq-list">
+          <details>
+            <summary>What happens to my birth details and answers?</summary>
+            <p>Your booking is sent to my email through a form service, and I use what you share only to prepare your reading. I never sell or share it. Ask any time and I'll delete it.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div>
+      <a class="wordmark" href="#top">Melissa's Moonstead</a>
+      <p>Astrology and reflection</p>
+    </div>
+    <div class="fine">
+      <p>Instagram: <strong data-config="instagram">@yourhandle</strong></p>
+      <p>Email: <strong data-config="email">your business email</strong></p>
+      <p>Readings start once payment arrives. Full refund any time before I begin.</p>
+      <p>For reflection and self-understanding. Not medical, legal, or financial advice. Science notes are general education, not medical or mental health guidance.</p>
+    </div>
+  </footer>
+</div>
+
+<script>
+(function () {
+  /* Your details. Fill these in, then set live to true on the real site. */
+  var CONFIG = {
+    live: true,
+    formAddress: "melissamoonstead@gmail.com",
+    cashtag: "mmoonstead",
+    paypal: "",
+    instagram: "@melissamoonstead",
+    email: "melissamoonstead@gmail.com",
+    urgentFull: false,
+    urgentSwitchUrl: "",
+    launchAt: "2026-11-27T04:30:00-05:00"
+  };
+
+  function $(id) { return document.getElementById(id); }
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function fill(sel, pairs, placeholder) {
+    if (placeholder) { var ph = el('option', null, placeholder); ph.value = ''; sel.appendChild(ph); }
+    pairs.forEach(function (p) { var o = el('option', null, p[1]); o.value = p[0]; sel.appendChild(o); });
+  }
+  function label(pairs, v) {
+    for (var i = 0; i < pairs.length; i++) if (pairs[i][0] === v) return pairs[i][1];
+    return '';
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-config]'), function (n) {
+    var v = CONFIG[n.getAttribute('data-config')];
+    if (v) n.textContent = v;
+  });
+  var payMethods = [CONFIG.cashtag && 'Cash App', CONFIG.paypal && 'PayPal'].filter(Boolean);
+  if (payMethods.length) Array.prototype.forEach.call(document.querySelectorAll('[data-pay-methods]'), function (n) { n.textContent = payMethods.join(' or '); });
+
+  (function openingGate() {
+    if (!CONFIG.launchAt) return;
+    var launch = Date.parse(CONFIG.launchAt);
+    if (isNaN(launch) || Date.now() >= launch) return;
+    if (/[?&](preview|invoice)(=|&|$)/.test(location.search || '')) return;
+    var gate = $('gate'), count = $('gate-count');
+    try {
+      $('gate-when').textContent = 'Opens ' + new Date(launch).toLocaleString('en-US', { weekday: 'long', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }).replace(' AM', ' am').replace(' PM', ' pm') + ' Eastern.';
+    } catch (e) {}
+    gate.hidden = false;
+    document.body.classList.add('gated');
+    var timer;
+    function tick() {
+      var ms = launch - Date.now();
+      if (ms <= 0) { clearInterval(timer); gate.hidden = true; document.body.classList.remove('gated'); return; }
+      var h = Math.floor(ms / 3600000), m = Math.floor((ms % 3600000) / 60000), sec = Math.floor((ms % 60000) / 1000);
+      count.textContent = (h ? h + 'h ' : '') + (h && m < 10 ? '0' : '') + m + 'm ' + (sec < 10 ? '0' : '') + sec + 's';
+    }
+    timer = setInterval(tick, 1000);
+    tick();
+  })();
+
+  /* header */
+  var topBar = document.querySelector('.top');
+  function onScroll() { topBar.classList.toggle('scrolled', window.scrollY > 8); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  var menuBtn = $('menu-btn'), mobileNav = $('mobile-nav');
+  function setMenu(open) {
+    mobileNav.hidden = !open;
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.querySelector('.menu-label').textContent = open ? 'Close' : 'Menu';
+  }
+  menuBtn.addEventListener('click', function () { setMenu(mobileNav.hidden); });
+  mobileNav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !mobileNav.hidden) { setMenu(false); menuBtn.focus(); }
+  });
+
+  /* hero */
+  var ticks = $('ticks');
+  for (var i = 0; i < 12; i++) {
+    var t = el('span', 'tick');
+    t.style.transform = 'translateX(-50%) rotate(' + (i * 30) + 'deg)';
+    ticks.appendChild(t);
+  }
+
+  /* profection finder */
+  var SIGNS = ['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'];
+  var RULERS = ['Mars','Venus','Mercury','the Moon','the Sun','Mercury','Venus','Mars','Jupiter','Saturn','Saturn','Jupiter'];
+  var HOUSES = [
+    'Self, body, and fresh starts. A year about who you are becoming.',
+    'Money, resources, and self-worth. A year about what you value and what sustains you.',
+    'Siblings, communication, short trips, and daily surroundings. A year about how you think and speak.',
+    'Home, family, roots, and parents. A year about where you come from and where you rest.',
+    'Pleasure, creativity, romance, and children. A year about what brings you joy.',
+    'Work, routines, daily habits, and obstacles. A year about the daily grind and how you care for yourself.',
+    'Partnerships, commitments, and the people across from you. A year about one-on-one relationships.',
+    'Shared resources, debt, endings, and transformation. A year about what you share and what you release.',
+    'Travel, higher learning, belief, and meaning. A year about widening your world.',
+    'Career, reputation, and public life. A year about what you are known for.',
+    'Friends, community, hopes, and allies. A year about the people who lift you up.',
+    'Solitude, rest, hidden things, and closure. A quieter year for what happens behind the scenes.'
+  ];
+  function ordinal(n) {
+    var s = ['th','st','nd','rd'], v = n % 100;
+    return n + (s[(v - 20) % 10] || s[v] || s[0]);
+  }
+  var risingSel = $('rising');
+  SIGNS.forEach(function (s, i) { var o = el('option', null, s); o.value = String(i); risingSel.appendChild(o); });
+  var strip = $('house-strip');
+  for (var h = 0; h < 12; h++) strip.appendChild(document.createElement('span'));
+  var ageInput = $('age'), ageError = $('age-error'), touched = false;
+  function renderProfection() {
+    var raw = ageInput.value.trim(), age = Number(raw);
+    var valid = raw !== '' && Number.isInteger(age) && age >= 0 && age <= 120;
+    ageError.hidden = valid;
+    if (!valid) return;
+    var idx = age % 12;
+    $('prof-house').textContent = ordinal(idx + 1) + ' house year';
+    $('prof-theme').textContent = HOUSES[idx];
+    Array.prototype.forEach.call(strip.children, function (n, i) { n.classList.toggle('on', i === idx); });
+    if (risingSel.value !== '') {
+      var signIdx = (Number(risingSel.value) + idx) % 12;
+      $('prof-lord').textContent = 'Profected sign: ' + SIGNS[signIdx] + ' · Lord of the year: ' + RULERS[signIdx];
+    } else {
+      $('prof-lord').textContent = 'Add your rising sign to find the lord of your year.';
+    }
+    $('prof-hint').textContent = touched ? 'Your year runs from your last birthday to your next one.' : 'Showing age 30 as an example. Change it to see yours.';
+  }
+  ageInput.addEventListener('input', function () { touched = true; renderProfection(); });
+  risingSel.addEventListener('change', function () { touched = true; renderProfection(); });
+  renderProfection();
+
+  /* booking */
+  var PRODUCTS = {
+    natal: { name: 'Natal chart', kind: 'reading', price: 50, birth: true },
+    profection: { name: 'Profection year', kind: 'reading', price: 30, birth: true, needsTime: true },
+    transits: { name: 'Transits', kind: 'reading', birth: true },
+    synastry: { name: 'Synastry', kind: 'reading', price: 100, birth: true },
+    urgent: { name: 'Same-day reading', kind: 'reading', price: 100, birth: true, urgent: true },
+    'journal-new': { name: 'New Moon journal', kind: 'journal', birth: false },
+    'journal-half': { name: 'Half Moon journal', kind: 'journal', birth: false },
+    'journal-full': { name: 'Full Moon journal', kind: 'journal', birth: true, needsTime: true }
+  };
+  var LENGTHS = [['month','1 month · $25'],['quarter','Quarterly, 3 months · $50'],['year','Annual, 12 months · $100']];
+  var LENGTH_PRICE = { month: 25, quarter: 50, year: 100 };
+  var JOURNAL_PRICE = { 'journal-new': { once: 12, pack: 30 }, 'journal-half': { once: 18, pack: 45 }, 'journal-full': { once: 25, pack: 63 } };
+  var PLAN_LABEL = { once: 'One month', pack: '3 months, paid upfront' };
+  function planPairs(product) {
+    var jp = JOURNAL_PRICE[product];
+    if (!jp) return [];
+    return [['once', 'One month · $' + jp.once], ['pack', '3 months, paid upfront · $' + jp.pack + ' ($' + Math.round(jp.pack / 3) + ' a month)']];
+  }
+  var RELATIONSHIPS = [['dating','Dating'],['established','Established relationship'],['marriage','Marriage']];
+  var CERTAINTY = [['exact','Exact, from a birth certificate'],['approx','Approximate, within an hour or so'],['unknown',"I don't know it"]];
+  var AREAS = [['childhood','Childhood'],['money','Money'],['self-worth','Self-worth'],['relationships','Relationships'],['family','Family'],['career','Career'],['body','Body'],['purpose','Purpose']];
+  var CONTEXT = {
+    mind: [['career','Career and work'],['love','Love and relationships'],['money','Money'],['family','Family and home'],['self','Self and identity'],['purpose','Purpose and direction'],['routine','Energy and daily routines']],
+    situation: [['stuck','Feeling stuck'],['decision','Facing a decision'],['starting','Starting something new'],['ending','Something is ending'],['healing','Healing from something'],['curious','Just curious']],
+    goal: [['clarity','Clarity on a decision'],['pattern','Understanding a pattern in my life'],['timing','Timing, and when to act'],['coming','A sense of what is coming']],
+    knowledge: [['new',"I'm new to it"],['big3','I know my big three'],['well','I know it well']]
+  };
+  var CONTEXT_LABELS = { mind: 'On their mind', situation: "What's going on", goal: 'What they want', knowledge: 'Chart knowledge' };
+  var CONTEXT_KEYS = ['mind','situation','goal','knowledge'];
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  var urgentFull = false;
+
+  var form = $('book-form');
+  fill($('f-length'), LENGTHS, 'Choose one');
+  fill($('f-relationship'), RELATIONSHIPS, 'Choose one');
+  CONTEXT_KEYS.forEach(function (k) { fill($('f-' + k), CONTEXT[k], 'Choose one'); });
+  fill($('f-bcert'), CERTAINTY, 'Choose one');
+  fill($('f-pcert'), CERTAINTY, 'Choose one');
+  var areaBox = $('f-areas');
+  AREAS.forEach(function (p) {
+    var lab = el('label', 'chip chip-check');
+    var cb = document.createElement('input');
+    cb.type = 'checkbox'; cb.value = p[0];
+    lab.appendChild(cb);
+    lab.appendChild(document.createTextNode(p[1]));
+    areaBox.appendChild(lab);
+  });
+  areaBox.addEventListener('change', function (e) {
+    var cb = e.target;
+    if (cb.type !== 'checkbox') return;
+    if (areaBox.querySelectorAll('input:checked').length > 2) {
+      cb.checked = false;
+      $('areas-hint').textContent = 'Choose up to two. Unselect one to pick another.';
+    } else {
+      $('areas-hint').textContent = 'Choose one or two.';
+    }
+    cb.parentNode.classList.toggle('on', cb.checked);
+  });
+
+  function val(id) { return $(id).value.trim(); }
+  function syncPlanOptions(product) {
+    var sel = $('f-plan');
+    if (sel.getAttribute('data-for') === product) return;
+    var cur = sel.value;
+    sel.textContent = '';
+    fill(sel, planPairs(product), 'Choose one');
+    sel.value = cur;
+    if (sel.value !== cur) sel.value = '';
+    sel.setAttribute('data-for', product);
+  }
+  function readState() {
+    return {
+      product: val('f-product'), length: val('f-length'), plan: val('f-plan'), relationship: val('f-relationship'),
+      areas: Array.prototype.map.call(areaBox.querySelectorAll('input:checked'), function (c) { return c.value; }),
+      mind: val('f-mind'), situation: val('f-situation'), goal: val('f-goal'), knowledge: val('f-knowledge'),
+      question: val('f-question'), name: val('f-name'), email: val('f-email'),
+      bdate: val('f-bdate'), bcert: val('f-bcert'), btime: val('f-btime'), bplace: val('f-bplace'),
+      pname: val('f-pname'), pdate: val('f-pdate'), pcert: val('f-pcert'), ptime: val('f-ptime'), pplace: val('f-pplace'),
+      agree: $('f-agree').checked
+    };
+  }
+  function showsContext(s) { var p = PRODUCTS[s.product]; return s.product === 'help' || (!!p && p.kind === 'reading'); }
+  function needsBirth(s) { var p = PRODUCTS[s.product]; return p ? p.birth : s.product === 'help'; }
+
+  function recommend(a) {
+    var key = null, reason = '';
+    if (a.mind === 'love' && (a.situation === 'decision' || a.situation === 'starting')) {
+      key = 'synastry'; reason = 'Love is on your mind and something is shifting, so looking at how two charts meet is a good place to start.';
+    } else if (a.goal === 'timing') {
+      key = 'transits'; reason = 'You want to know when to act, and transits show what is moving through your chart and when it peaks.';
+    } else if (a.goal === 'coming') {
+      key = 'profection'; reason = 'You want a sense of what is ahead, and your profection year shows what this year of your life is about.';
+    } else if (a.knowledge === 'new') {
+      key = 'natal'; reason = 'You are new to your chart, so a natal reading gives you the foundation everything else builds on.';
+    } else if (a.goal === 'pattern') {
+      key = 'natal'; reason = 'You want to understand a pattern, and your natal chart is where your patterns start.';
+    } else if (a.goal === 'clarity' || a.situation === 'decision') {
+      key = 'transits'; reason = 'You are weighing a decision, and transits show the timing around it.';
+    } else if (a.mind || a.situation || a.knowledge) {
+      key = 'natal'; reason = 'A natal reading is the best place to start, and it makes every later reading richer.';
+    }
+    if (key === 'profection' && a.bcert === 'unknown') {
+      key = 'transits'; reason = 'Profections need a birth time, so Transits is the better fit. It shows what is moving through your chart and when.';
+    }
+    return key ? { key: key, reason: reason } : null;
+  }
+
+  function birthNote(s) {
+    var c = s.bcert, p = s.product;
+    if (c === 'unknown') {
+      if (p === 'natal') return "Without a birth time I can't calculate your rising sign or houses, so your reading will focus on your planets, signs, and aspects and will be more general.";
+      if (p === 'synastry') return 'Without a birth time I can compare planets and aspects but not houses, so parts of your reading will be more general.';
+      if (p === 'transits') return 'Without a birth time, transits are read to your planets rather than your houses, so your reading will be more general.';
+      if (p === 'urgent') return "Without a birth time I'll answer from your planets and current transits rather than your houses, so the answer will be more general.";
+    } else if (c === 'approx' && (p === 'natal' || p === 'profection' || p === 'synastry' || p === 'urgent' || p === 'journal-full')) {
+      return 'An approximate time is usually enough. If it puts your rising sign near a sign change, some house-based details may shift.';
+    }
+    return '';
+  }
+
+  function priceOf(s) {
+    var p = PRODUCTS[s.product];
+    if (!p) return null;
+    if (s.product === 'transits') return s.length ? LENGTH_PRICE[s.length] : null;
+    if (p.kind === 'journal') return s.plan ? JOURNAL_PRICE[s.product][s.plan] : null;
+    return p.price;
+  }
+  function priceText(s) {
+    var p = PRODUCTS[s.product], n = priceOf(s);
+    if (n != null) return '$' + n;
+    if (s.product === 'transits') return '$25 to $100';
+    if (p && p.kind === 'journal') return '$' + JOURNAL_PRICE[s.product].once + ' or $' + JOURNAL_PRICE[s.product].pack;
+    return '';
+  }
+  function detailText(s) {
+    if (s.product === 'transits') return label(LENGTHS, s.length).split(' · ')[0];
+    if (PRODUCTS[s.product] && PRODUCTS[s.product].kind === 'journal') return PLAN_LABEL[s.plan] || '';
+    if (s.product === 'synastry') return label(RELATIONSHIPS, s.relationship);
+    return '';
+  }
+  function deliveryText(s) {
+    var p = PRODUCTS[s.product];
+    if (!p) return '';
+    if (p.kind === 'journal') return s.plan === 'pack' ? 'Your first set is emailed within 3–5 business days of payment, then on the 1st of each of the next two months.' : 'Emailed as a PDF within 3–5 business days of payment.';
+    if (s.product === 'urgent') return 'Book and pay by 12 pm Eastern and your PDF arrives by 10 pm Eastern the same day. After 12 pm, it arrives by 10 pm the next day.';
+    return 'A 2–5 page PDF, emailed within 3–5 business days of payment.';
+  }
+
+  function requirements(s) {
+    var p = PRODUCTS[s.product], req = [];
+    req.push({ id: 'f-product', ok: !!p && !(s.product === 'urgent' && urgentFull), msg: s.product === 'urgent' ? "Today's same-day spots are full. Choose another reading." : s.product === 'help' ? 'Choose a reading. Your suggestion appears after the context questions.' : 'Choose a reading or journal.' });
+    if (s.product === 'transits') req.push({ id: 'f-length', ok: !!s.length, msg: 'Choose how far ahead to look.' });
+    if (p && p.kind === 'journal') req.push({ id: 'f-plan', ok: !!s.plan, msg: 'Choose one month or three.' });
+    if (s.product === 'journal-half') req.push({ id: 'f-areas', ok: s.areas.length >= 1, msg: 'Choose one or two areas.' });
+    if (s.product === 'synastry') req.push({ id: 'f-relationship', ok: !!s.relationship, msg: 'Tell me what kind of relationship it is.' });
+    if (showsContext(s)) CONTEXT_KEYS.forEach(function (k) { req.push({ id: 'f-' + k, ok: !!s[k], msg: 'Choose an answer.' }); });
+    if (s.product === 'urgent') req.push({ id: 'f-question', ok: !!s.question, msg: 'Add the question you need answered today.' });
+    req.push({ id: 'f-name', ok: !!s.name, msg: 'Add your name.' });
+    req.push({ id: 'f-email', ok: EMAIL_RE.test(s.email), msg: s.email ? 'Check your email address. It should look like name@email.com.' : 'Add the email where your invoice and PDF should go.' });
+    if (needsBirth(s)) {
+      var blocked = !!(p && p.needsTime) && s.bcert === 'unknown';
+      req.push({ id: 'f-bdate', ok: !!s.bdate, msg: 'Add your birth date.' });
+      req.push({ id: 'f-bcert', ok: !!s.bcert && !blocked, msg: !s.bcert ? 'Choose how sure you are of your birth time.' : (s.product === 'profection' ? 'Profection readings need a birth time. Add an approximate time, or choose Transits instead.' : 'The Full Moon journal needs a birth time. Add an approximate time, or choose New Moon or Half Moon.') });
+      if (s.bcert && s.bcert !== 'unknown') req.push({ id: 'f-btime', ok: !!s.btime, msg: 'Add your birth time.' });
+      req.push({ id: 'f-bplace', ok: !!s.bplace, msg: 'Add the city where you were born.' });
+    }
+    if (s.product === 'synastry') {
+      req.push({ id: 'f-pdate', ok: !!s.pdate, msg: 'Add their birth date.' });
+      req.push({ id: 'f-pcert', ok: !!s.pcert, msg: 'Choose how sure you are of their birth time.' });
+      if (s.pcert && s.pcert !== 'unknown') req.push({ id: 'f-ptime', ok: !!s.ptime, msg: 'Add their birth time.' });
+      req.push({ id: 'f-pplace', ok: !!s.pplace, msg: 'Add the city where they were born.' });
+    }
+    req.push({ id: 'f-agree', ok: s.agree, msg: 'Check the box to agree before sending.' });
+    return req;
+  }
+
+  var flagged = {};
+  function showError(r) {
+    var c = $(r.id);
+    if (!c) return;
+    c.setAttribute('aria-invalid', 'true');
+    var err = $('err-' + r.id);
+    if (!err) {
+      err = el('p', 'form-error');
+      err.id = 'err-' + r.id;
+      var anchor = r.id === 'f-agree' ? c.closest('label') : (r.id === 'f-areas' ? $('areas-hint') : c);
+      anchor.insertAdjacentElement('afterend', err);
+      c.setAttribute('aria-describedby', err.id);
+    }
+    err.textContent = r.msg;
+    flagged[r.id] = true;
+  }
+  function clearError(id) {
+    var c = $(id);
+    if (c) { c.removeAttribute('aria-invalid'); c.removeAttribute('aria-describedby'); }
+    var err = $('err-' + id);
+    if (err) err.parentNode.removeChild(err);
+    delete flagged[id];
+  }
+
+  function show(id, on) { $(id).hidden = !on; }
+  function addRow(box, k, v) {
+    var r = el('div', 'sum-row');
+    r.appendChild(el('span', null, k));
+    r.appendChild(el('span', null, v));
+    box.appendChild(r);
+  }
+
+  function renderSuggest(s) {
+    var box = $('suggest');
+    box.textContent = '';
+    if (s.product !== 'help') return;
+    box.appendChild(el('p', 'eyebrow', 'Suggested for you'));
+    var rec = recommend(s);
+    if (!rec) { box.appendChild(el('p', 'hint', 'Answer the questions above and a suggestion appears here.')); return; }
+    var p = PRODUCTS[rec.key];
+    box.appendChild(el('p', 'suggest-name', p.name + ' · ' + (rec.key === 'transits' ? 'from $25' : '$' + p.price)));
+    box.appendChild(el('p', 'hint', rec.reason));
+    var b = el('button', 'btn btn-small', 'Choose this reading');
+    b.type = 'button';
+    b.addEventListener('click', function () { $('f-product').value = rec.key; render(); $('f-product').focus(); });
+    box.appendChild(b);
+  }
+
+  function renderSummary(s) {
+    var body = $('sum-body');
+    body.textContent = '';
+    var p = PRODUCTS[s.product];
+    if (!p) {
+      body.appendChild(el('p', 'hint', s.product === 'help' ? 'Answer the context questions, then choose your suggested reading to see your price.' : 'Choose a reading or journal to see your summary and price.'));
+      return;
+    }
+    var rows = el('div', 'sum-rows');
+    addRow(rows, 'Item', p.name);
+    var d = detailText(s);
+    if (d) addRow(rows, s.product === 'transits' ? 'Length' : s.product === 'synastry' ? 'Relationship' : 'Plan', d);
+    if (s.product === 'journal-half' && s.areas.length) addRow(rows, 'Areas', s.areas.map(function (a) { return label(AREAS, a); }).join(', '));
+    body.appendChild(rows);
+    var total = el('p', 'sum-total');
+    total.appendChild(el('span', null, 'Total'));
+    total.appendChild(el('span', null, priceText(s)));
+    body.appendChild(total);
+    body.appendChild(el('p', 'hint', deliveryText(s)));
+    var note = birthNote(s);
+    if (note) body.appendChild(el('p', 'callout', note));
+  }
+
+  function render() {
+    syncPlanOptions(val('f-product'));
+    var s = readState(), p = PRODUCTS[s.product];
+    show('opt-length', s.product === 'transits');
+    show('opt-plan', !!p && p.kind === 'journal');
+    show('opt-areas', s.product === 'journal-half');
+    show('opt-relationship', s.product === 'synastry');
+    show('step-context', showsContext(s));
+    show('suggest', s.product === 'help');
+    show('birth-group', needsBirth(s));
+    show('btime-wrap', !!s.bcert && s.bcert !== 'unknown');
+    show('partner-group', s.product === 'synastry');
+    show('ptime-wrap', !!s.pcert && s.pcert !== 'unknown');
+    $('f-question-label').textContent = s.product === 'urgent' ? 'What do you need answered today?' : (p && p.kind === 'journal') ? "Anything you'd like me to know?" : 'What would you like me to focus on?';
+    $('f-question-opt').hidden = s.product === 'urgent';
+    renderSuggest(s);
+    var req = requirements(s);
+    var done = req.filter(function (r) { return r.ok; }).length;
+    $('progress-text').textContent = done === 0 ? 'Nothing filled in yet' : (done === req.length ? 'Ready to send' : done + ' of ' + req.length + ' done');
+    $('pmoon-shade').style.transform = 'translateX(' + (-100 * done / req.length) + '%)';
+    Object.keys(flagged).forEach(function (id) {
+      var r = req.filter(function (x) { return x.id === id; })[0];
+      if (!r || r.ok) clearError(id);
+      else showError(r);
+    });
+    if (!Object.keys(flagged).length) $('send-error').textContent = '';
+    renderSummary(s);
+  }
+  form.addEventListener('input', render);
+  form.addEventListener('change', render);
+
+  function makeOrder() {
+    var d = new Date();
+    function pad(n) { return (n < 10 ? '0' : '') + n; }
+    return 'MM-' + pad(d.getMonth() + 1) + pad(d.getDate()) + '-' + String(Math.floor(1000 + Math.random() * 9000));
+  }
+  function cashLink(a) { return CONFIG.cashtag ? 'https://cash.app/$' + CONFIG.cashtag.replace(/^\$/, '') + '/' + a : ''; }
+  function paypalLink(a) { return CONFIG.paypal ? 'https://paypal.me/' + CONFIG.paypal + '/' + a + 'USD' : ''; }
+
+  function invoiceFrom(s) {
+    var p = PRODUCTS[s.product], d = detailText(s);
+    return { order: makeOrder(), item: d ? p.name + ' · ' + d : p.name, amount: priceOf(s), kind: p.urgent ? 'urgent' : p.kind, pack: p.kind === 'journal' && s.plan === 'pack' };
+  }
+  function deliveryLine(inv, plain) {
+    var dash = plain ? '-' : '–';
+    if (inv.kind === 'urgent') return 'I start as soon as your payment arrives. Paid by 12 pm Eastern, your PDF arrives by 10 pm Eastern today. Paid after 12 pm, it arrives by 10 pm tomorrow.';
+    return 'I start once your payment arrives, and your ' + (inv.kind === 'journal' ? 'prompts arrive' : '2' + dash + '5 page PDF arrives') + ' by email within 3' + dash + '5 business days.';
+  }
+  function invoiceText(inv) {
+    var lines = [
+      "Thank you for booking with Melissa's Moonstead. Here is your invoice.",
+      '',
+      'Invoice ' + inv.order,
+      inv.item + ': $' + inv.amount,
+      'Total due: $' + inv.amount,
+      ''
+    ];
+    if (CONFIG.cashtag) lines.push('Pay with Cash App: ' + cashLink(inv.amount));
+    if (CONFIG.paypal) lines.push('Pay with PayPal: ' + paypalLink(inv.amount));
+    lines.push("Prefer Apple Cash? Reply to this email and I'll send you a request.");
+    lines.push('');
+    lines.push('Please put ' + inv.order + ' in the payment note. ' + deliveryLine(inv, true));
+    if (inv.pack) lines.push('This covers three monthly sets. After the first, the next two arrive on the 1st of each month.');
+    lines.push('You can get a full refund any time before I begin.');
+    lines.push('');
+    lines.push("Melissa's Moonstead");
+    return lines.join('\n');
+  }
+  function buildPayload(s, inv) {
+    var box = $('payload');
+    box.textContent = '';
+    function add(name, value) {
+      if (value == null || value === '') return;
+      var i = document.createElement('input');
+      i.type = 'hidden'; i.name = name; i.value = value;
+      box.appendChild(i);
+    }
+    var params = new URLSearchParams({ invoice: inv.order, item: inv.item, amount: String(inv.amount), kind: inv.kind, pack: inv.pack ? '1' : '0' });
+    add('_subject', (inv.kind === 'urgent' ? 'URGENT same-day booking ' : 'New booking ') + inv.order + ': ' + inv.item + ' ($' + inv.amount + ')');
+    add('_template', 'table');
+    add('_next', location.origin + location.pathname + '?' + params.toString() + '#book');
+    add('_autoresponse', invoiceText(inv));
+    add('email', s.email);
+    add('Name', s.name);
+    add('Order', inv.order);
+    add('Item', inv.item);
+    add('Price', '$' + inv.amount);
+    if (s.product === 'journal-half') add('Areas', s.areas.map(function (a) { return label(AREAS, a); }).join(', '));
+    add('Question', s.question);
+    if (showsContext(s)) CONTEXT_KEYS.forEach(function (k) { add(CONTEXT_LABELS[k], label(CONTEXT[k], s[k])); });
+    if (needsBirth(s)) {
+      add('Birth date', s.bdate);
+      add('Birth time', s.bcert === 'unknown' ? 'Unknown' : s.btime + ' (' + label(CERTAINTY, s.bcert) + ')');
+      add('Birth city', s.bplace);
+    }
+    if (s.product === 'synastry') {
+      add('Partner name', s.pname);
+      add('Partner birth date', s.pdate);
+      add('Partner birth time', s.pcert === 'unknown' ? 'Unknown' : s.ptime + ' (' + label(CERTAINTY, s.pcert) + ')');
+      add('Partner birth city', s.pplace);
+    }
+  }
+
+  function renderInvoice(inv, preview) {
+    form.classList.add('done');
+    $('panel-send').hidden = true;
+    $('progress').hidden = true;
+    $('panel-title').textContent = preview ? 'Your invoice (preview)' : 'Request sent';
+    var body = $('sum-body');
+    body.textContent = '';
+    body.appendChild(el('p', 'invoice-no', 'Invoice ' + inv.order));
+    var rows = el('div', 'sum-rows');
+    addRow(rows, inv.item, '$' + inv.amount);
+    body.appendChild(rows);
+    var total = el('p', 'sum-total');
+    total.appendChild(el('span', null, 'Total due'));
+    total.appendChild(el('span', null, '$' + inv.amount));
+    body.appendChild(total);
+    if (inv.pack) body.appendChild(el('p', 'hint', 'This covers three monthly sets. After the first, the next two arrive on the 1st of each month.'));
+    var pay = el('div', 'pay-row');
+    var payOptions = [['Cash App', cashLink(inv.amount)], ['PayPal', paypalLink(inv.amount)]].filter(function (p) { return preview || p[1]; });
+    if (!payOptions.length) body.appendChild(el('p', 'hint', "Reply to your invoice email and I'll send you payment details."));
+    payOptions.forEach(function (p) {
+      var a = el('a', 'btn btn-pay');
+      a.appendChild(el('span', null, 'Pay with ' + p[0]));
+      a.appendChild(el('span', 'pay-amt', '$' + inv.amount));
+      if (p[1]) { a.href = p[1]; a.target = '_blank'; a.rel = 'noopener'; }
+      else { a.href = '#book'; a.setAttribute('aria-disabled', 'true'); a.addEventListener('click', function (ev) { ev.preventDefault(); }); }
+      pay.appendChild(a);
+    });
+    body.appendChild(pay);
+    body.appendChild(el('p', 'hint', "Prefer Apple Cash? Reply to your invoice email and I'll send you a request."));
+    body.appendChild(el('p', 'callout', 'Put ' + inv.order + ' in the payment note. ' + deliveryLine(inv, false)));
+    body.appendChild(el('p', 'hint', preview
+      ? 'Preview only. On the live site, sending this emails the request to you and this invoice to your customer.'
+      : "A copy of this invoice is on its way to your inbox. If you don't see it in a few minutes, check your spam folder."));
+    if (preview && !(CONFIG.cashtag && CONFIG.paypal)) body.appendChild(el('p', 'hint', 'The pay buttons start working once your Cash App and PayPal names are added.'));
+    var again = el('button', 'btn', 'Book something else');
+    again.type = 'button';
+    again.addEventListener('click', resetBooking);
+    body.appendChild(again);
+    $('book').scrollIntoView({ block: 'start' });
+  }
+
+  function resetBooking() {
+    form.reset();
+    form.classList.remove('done');
+    $('panel-send').hidden = false;
+    $('progress').hidden = false;
+    $('panel-title').textContent = 'Review and send';
+    Array.prototype.forEach.call(areaBox.querySelectorAll('.chip-check'), function (l) { l.classList.remove('on'); });
+    Object.keys(flagged).forEach(clearError);
+    $('send-btn').disabled = false;
+    $('send-btn').textContent = 'Send my request';
+    try { if (location.search) history.replaceState(null, '', location.pathname + '#book'); } catch (e) {}
+    render();
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var s = readState(), req = requirements(s), seen = {}, missing = [];
+    req.forEach(function (r) { if (!r.ok && !seen[r.id]) { seen[r.id] = true; missing.push(r); } });
+    if (missing.length) {
+      missing.forEach(showError);
+      $('send-error').textContent = missing.length === 1 ? 'One thing still needs your attention.' : missing.length + ' things still need your attention. They are marked above.';
+      var first = $(missing[0].id);
+      if (first && first.focus) first.focus();
+      return;
+    }
+    $('send-error').textContent = '';
+    var inv = invoiceFrom(s);
+    if (!CONFIG.live || !CONFIG.formAddress) { renderInvoice(inv, true); return; }
+    buildPayload(s, inv);
+    form.setAttribute('action', 'https://formsubmit.co/' + CONFIG.formAddress);
+    form.setAttribute('method', 'POST');
+    $('send-btn').disabled = true;
+    $('send-btn').textContent = 'Sending…';
+    HTMLFormElement.prototype.submit.call(form);
+  });
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-book]');
+    if (!b) return;
+    if (form.classList.contains('done')) resetBooking();
+    $('f-product').value = b.getAttribute('data-book');
+    render();
+    $('book').scrollIntoView({ block: 'start' });
+    $('f-product').focus({ preventScroll: true });
+  });
+
+  function setUrgentFull(full) {
+    urgentFull = !!full;
+    var band = document.querySelector('.urgent');
+    band.classList.toggle('is-full', urgentFull);
+    band.querySelector('.urgent-full-msg').hidden = !urgentFull;
+    var btn = $('urgent-btn');
+    btn.disabled = urgentFull;
+    btn.textContent = urgentFull ? 'Full today' : 'Book same-day';
+    var opt = $('f-product').querySelector('option[value="urgent"]');
+    opt.disabled = urgentFull;
+    opt.textContent = urgentFull ? 'Same-day reading · full today' : 'Same-day reading · $100';
+    render();
+  }
+  if (CONFIG.urgentFull) setUrgentFull(true);
+  if (CONFIG.urgentSwitchUrl && window.fetch) {
+    fetch(CONFIG.urgentSwitchUrl, { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.text() : ''; })
+      .then(function (t) {
+        var first = (t.split(/[\r\n,]/)[0] || '').replace(/"/g, '').trim();
+        if (/^(full|closed)/i.test(first)) setUrgentFull(true);
+      })
+      .catch(function () {});
+  }
+
+  var qs = null;
+  try { qs = new URLSearchParams(location.search); } catch (e) {}
+  var order = qs && qs.get('invoice');
+  if (order && /^MM-\d{4}-\d{4}$/.test(order)) {
+    render();
+    renderInvoice({ order: order, item: qs.get('item') || 'Your booking', amount: Number(qs.get('amount')) || 0, kind: (qs.get('kind') === 'journal' || qs.get('kind') === 'urgent') ? qs.get('kind') : 'reading', pack: qs.get('pack') === '1' }, false);
+  } else {
+    render();
+  }
+
+  /* sample prompts */
+  var PROMPTS = {
+    area: [
+      ['Childhood', 'What did you learn you had to be in order to be loved, and where do you still play that role today?', 'Early experiences shape the expectations your brain brings into relationships. Writing them down makes them visible, and what you can see, you can start to update.'],
+      ['Money', 'Finish this sentence without editing it: "People who have money are..." Whose voice does that sound like?', 'Beliefs you heard early and often can turn into fast, automatic thoughts. Catching the exact words gives your prefrontal cortex something concrete to question.'],
+      ['Self-worth', 'Write about a compliment you brushed off recently. What would it have cost you to believe it?', 'Brains tend to give negative information more weight than positive, a pattern called negativity bias. Writing down the good on purpose helps even the scale.'],
+      ['Relationships', 'What do you tend to over-give in relationships, and what are you quietly hoping to get back?', 'Every time you repeat a pattern, the pathway behind it gets a little stronger. Noticing the trade you are making is how you start building a new one.'],
+      ['Body', 'Where in your body do you feel it when you are about to say yes but mean no?', 'Interoception, your sense of what is happening inside your body, often registers a feeling before your thoughts catch up. Your body may know the answer first.'],
+      ['Career', 'Whose definition of success are you working toward right now? Write it out, then write your own.', 'Imagining your future draws on the same brain network you use for self-reflection. Writing your own definition gives that network a clearer target.']
+    ],
+    placement: [
+      ['Saturn', 'Where in your life do you expect to be tested? Describe the first time you remember feeling you had to earn your place.', 'Under stress, the brain falls back on its most practiced responses. Tracing a pattern to where it started makes it easier to see it as learned, not fixed.'],
+      ['Moon', 'What do you need when you are overwhelmed, and who taught you whether it was okay to ask for it?', 'We first learn to calm down with help from the people who raised us, a process called co-regulation. Knowing who taught you helps explain what your nervous system expects now.'],
+      ['12th house', 'What part of yourself do you only meet in private? If it could speak freely for one page, what would it say?', 'Research on expressive writing suggests that putting private thoughts on paper can ease the effort of holding them in.'],
+      ['Pluto', 'What are you still holding onto that has already ended? What would you have to feel if you let it go?', "Letting go comes with grief. Naming what you feel, called affect labeling, can help turn down the brain's alarm response."],
+      ['Chiron', 'Where do you most want to help other people, and how does that mirror something you needed yourself?', "Helping others is linked with activity in the brain's reward system. Knowing where the urge comes from helps keep it generous instead of draining."],
+      ['Venus', 'What do you believe you have to give up in order to be chosen?', 'Studies suggest social rejection can activate some of the same brain regions as physical pain, which is part of why the fear of not being chosen runs so deep.']
+    ]
+  };
+  var chipButtons = [];
+  function selectPrompt(btn, p) {
+    chipButtons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+    $('prompt-label').textContent = 'Sample prompt · ' + p[0];
+    $('prompt-text').textContent = p[1];
+    $('prompt-note').textContent = p[2];
+  }
+  [['area','chips-area'],['placement','chips-placement']].forEach(function (g) {
+    var box = $(g[1]);
+    PROMPTS[g[0]].forEach(function (p) {
+      var b = el('button', 'chip', p[0]);
+      b.type = 'button';
+      b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function () { selectPrompt(b, p); });
+      chipButtons.push(b);
+      box.appendChild(b);
+    });
+  });
+  selectPrompt(chipButtons[0], PROMPTS.area[0]);
+})();
+</script>
+</body>
+</html>
